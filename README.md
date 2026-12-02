@@ -234,7 +234,7 @@ Every shortcut works globally or inside the Enzo window and can be customized in
 | **Bot-free meeting capture** | ✓ | — | ✓ | ✓ | ✓ | — |
 | **Cross-call voice recognition** | ✓ *(local)* | — | Single-call | Invite-based | Call app names | — |
 | **Recall memory + 11-app Chat** | ✓ | — | — | — | Meetings only | — |
-| **Paid starting price** | **$10/mo** | $25 one-time | $8.49/mo | From $12/mo | $14/mo | Free |
+| **Paid starting price** | **$10/mo** *($8.33/mo yr)* | $25 one-time | $8.49/mo | From $12/mo | $14/mo | Free |
 
 [See the full 15-app Mac comparison matrix →](https://tryenzo.ai/compare)
 
