@@ -49,7 +49,6 @@
   <a href="#keyboard-shortcuts">Shortcuts</a> &nbsp;·&nbsp;
   <a href="#how-enzo-compares">Compare</a> &nbsp;·&nbsp;
   <a href="#install--verify">Install</a> &nbsp;·&nbsp;
-  <a href="#plans">Plans</a> &nbsp;·&nbsp;
   <a href="#faq">FAQ</a>
 </p>
 
@@ -259,26 +258,11 @@ spctl --assess --type execute -vv /Applications/Enzo.app
 
 ---
 
-## Plans
+## Pricing
 
-Start free with no time limit and no credit card. Upgrade in the app when you want unlimited dictation, more meeting minutes, full-history Chat, and scheduled Loops.
+**Free to start, no credit card required.** Free includes 5,000 dictated words and 60 meeting minutes every week, local speaker recognition, Recall timeline & search, and all 11 connected apps. Upgrade in-app to **Plus** ($10/mo) or **Pro** ($20/mo) for unlimited dictation, more meeting minutes and AI, full-history Chat, and scheduled Loops — backed by a 14-day money-back guarantee.
 
-| What you get | Free<br><sub>$0</sub> | Plus<br><sub>$10 / month</sub> | Pro<br><sub>$20 / month</sub> |
-| :-- | :-: | :-: | :-: |
-| Dictation into your apps* | 5,000 words / week | **Unlimited** | **Unlimited** |
-| Meetings with speaker notes* | 60 minutes / week | 180 minutes / week | **Unlimited** |
-| Weekly AI allowance* | Included | 5× Free | 20× Free |
-| Chat effort | Low | Low, Medium & High | Low, Medium & High |
-| Chat memory | Today & last active day | All your history | All your history |
-| Scheduled Loops | Run manually only | ✓ | At High effort |
-| AI titles for your Recall timeline | First day only | ✓ | ✓ |
-| Checks Mail & Messages for replies you owe | Every 15 min *(uses weekly AI)* | Every 15 min | Every 15 min |
-
-Every plan includes local voice-based speaker recognition, local Recall timeline & search, all 11 connected apps, Mail drafts, and local-only storage on your Mac.
-
-**14-day money-back guarantee on Plus and Pro.** Request a full refund within 14 days of your first payment in **Settings › Billing** or at [hello@tryenzo.ai](mailto:hello@tryenzo.ai), and cancel anytime. Annual billing includes two months free ($100/year for Plus, $200/year for Pro).
-
-<sub>*Past a weekly limit, new dictation or meeting recording waits until your weekly reset; a recording already under way always finishes, and everything saved stays readable. AI usage renews every week; longer questions and higher effort use more.</sub>
+[Compare plans & allowances on tryenzo.ai/pricing →](https://tryenzo.ai/pricing)
 
 <br>
 
