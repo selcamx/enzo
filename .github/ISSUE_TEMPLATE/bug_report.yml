@@ -13,14 +13,14 @@ body:
     attributes:
       label: Enzo version
       description: In the menu bar, choose Enzo › About Enzo.
-      placeholder: "e.g. 2.0.9"
+      placeholder: "e.g. 2.0.11"
     validations:
       required: true
   - type: input
     id: macos
     attributes:
       label: macOS version
-      placeholder: "e.g. macOS 15.6 or macOS 26.1"
+      placeholder: "e.g. macOS 15.8 or macOS 26.1"
     validations:
       required: true
   - type: input
@@ -37,11 +37,11 @@ body:
       options:
         - Dictation
         - Meetings and Speak (recordings)
-        - Chat
+        - Chat & Projects
         - Recall
-        - Routines
+        - Loops
         - People (voice profiles)
-        - Connections (Mail, Calendar, etc.)
+        - Apps (Mail, Calendar, Notion, coding agents, etc.)
         - Notch, island, or Ghost mode
         - Setup, permissions, or updates
         - Account or billing

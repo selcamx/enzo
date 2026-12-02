@@ -7,7 +7,7 @@ contact_links:
     url: https://tryenzo.ai/guides
     about: How to dictate, record meetings, and get transcripts with speaker names.
   - name: Account, billing, or private support
-    url: https://github.com/selcamx/enzo#support
+    url: https://github.com/selcamx/enzo#support--community
     about: Email hello@tryenzo.ai. Please don’t include account or billing details in a public issue.
   - name: Report a security vulnerability
     url: https://github.com/selcamx/enzo/security/policy

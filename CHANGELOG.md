@@ -7,6 +7,52 @@ All notable changes to **Enzo for Mac** (`v2.0.0` and later). Every release is s
 
 ---
 
+## [v2.0.11](https://github.com/selcamx/enzo/releases/tag/v2.0.11) — 2026-11-29
+
+### New
+
+- **Projects in Chat.** Group chats, recordings, files, and people into projects with shared context and instructions.
+- **Notion and coding agent apps.** Connect Notion, Claude Code, Codex, and Gemini CLI in Apps to search pages and local sessions.
+- **Live meeting scratchpad.** Jot notes in the notch or main window during a call to guide Enzo’s summary and action items.
+- **Personal vocabulary.** Add custom names, terms, and spoken aliases in Settings › Recording for accurate transcripts.
+
+### Improved
+
+- **Routines are now Loops.** Describe a schedule in plain English to create recurring checks and recaps in the renamed Loops page.
+- **Slash commands and @ mentions in Chat.** Type `/` for time ranges and prompts or `@` to pin specific apps and sources in the message box.
+- **Turn rail and actions in Chat.** Jump between turns from the right-edge rail, save Markdown or CSV files to connected folders, and update events or reminders.
+- **Faster search across Speak and Chat.** Find recordings, speaker names, and past chats faster with instant substring and accent-insensitive matching.
+- **Collapsible icon rail and Glass sounds.** Collapse the sidebar into a compact icon rail, with a top-left search bar and seven subtle Glass sounds.
+- **Quick Settings, mic meter, and menu bar.** Test your microphone inline in Settings and switch mics directly from the Notch or menu bar.
+- **Direct Google sign-in and launch reveal.** Sign in with Google directly on tryenzo.ai, followed by a smooth cold-launch reveal into your workspace.
+- **Cleaner call audio and attachments.** Stronger call echo suppression on speakers and faster handling of pasted screenshots and Office documents.
+
+### Fixed
+
+- **Notch, Island, and card hover polish.** Fixed edge-case hover jitter, Moment card collapse glitches, and hand-pointer hit targets across the app.
+- **Stale background retries and deleted recordings.** Stopped background indexing retries while busy and ensured deleted recordings clear their search data immediately.
+- **Rolling vs. calendar date questions.** Fixed Chat date ranges so questions like “the last 7 days” and “last week” cover the exact days you meant.
+
+---
+
+## [v2.0.10](https://github.com/selcamx/enzo/releases/tag/v2.0.10) — 2026-11-21
+
+### New
+
+- **Creator discount in Billing.** Enter a creator’s @name in Settings › Billing, or come through their link, to get 20% off your first Plus or Pro payment.
+- **Creator program in Account.** Find the Enzo Creator Program in Settings › Account to earn 30% for 12 months on subscribers you refer.
+
+### Improved
+
+- **Speak record button and mode menu.** Cleaner split record control with a balanced mode menu for starting dictation or meetings faster.
+- **Meeting notes toast and inline rename.** Refined notes-ready notification and direct inline title editing on meeting cards in Chat.
+
+### Fixed
+
+- **Missing periods across dictation pauses.** Fixed occasional dropped sentence endings when resuming dictation after a pause.
+
+---
+
 ## [v2.0.9](https://github.com/selcamx/enzo/releases/tag/v2.0.9) — 2026-11-20
 
 ### New
