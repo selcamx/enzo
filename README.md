@@ -67,9 +67,16 @@
 
 <br>
 
-https://github.com/user-attachments/assets/5ffdf7e7-f242-4c8c-8b4d-dc02fa022551
+<p align="center">
+  <a href="https://tryenzo.ai/benchmark">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/readme/benchmark-dark.svg">
+      <img src=".github/readme/benchmark-light.svg" width="100%" alt="Apple M4 dictation benchmark across 8 Mac apps: Enzo finishes a 5-minute clip in 100 ms with 1.13% word error rate and 87 MB idle RAM">
+    </picture>
+  </a>
+</p>
 
-<p align="center"><sub>Enzo in 70 seconds. Screens are redrawn from the app, voices are generated, and the work shown is sample work.</sub></p>
+<p align="center"><sub>Verified across 149 unattended Apple M4 runs (Nov 2026) &nbsp;·&nbsp; <a href="https://tryenzo.ai/benchmark">Explore all 149 runs &amp; methodology →</a></sub></p>
 
 <br>
 
@@ -150,15 +157,6 @@ Turn recurring questions into **Loops** — describe a schedule in plain English
 ## Benchmarks & Specs
 
 Verified across **149 unattended runs** on identical Apple M4 audio (`5 s`, `15 s`, `1 min`, and `5 min` clips over BlackHole 2ch, November 2026):
-
-<p align="center">
-  <a href="https://tryenzo.ai/benchmark">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/readme/benchmark-dark.svg">
-      <img src=".github/readme/benchmark-light.svg" width="100%" alt="Apple M4 dictation benchmark across 8 Mac apps: Enzo finishes a 5-minute clip in 100 ms with 1.13% word error rate and 87 MB idle RAM">
-    </picture>
-  </a>
-</p>
 
 | Metric | Detail |
 | :-- | :-- |
