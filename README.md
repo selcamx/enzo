@@ -163,8 +163,18 @@ Audio, transcripts, voiceprints, chats, and Recall stay encrypted in `~/Library/
 
 ## Install & Requirements
 
+**Homebrew:**
+
+```bash
+brew install --cask selcamx/tap/enzo
+```
+
+**Or direct DMG:**
+
 1. **[Download the latest signed DMG](https://tryenzo.ai/download?from=github_readme)** (or grab any release from [GitHub Releases](https://github.com/selcamx/enzo/releases)).
 2. Drag **Enzo.app** into `/Applications` and sign in with Apple, Google, or an email code (no credit card needed). Local models download automatically in the background and updates install via Sparkle.
+
+Verify the Apple Developer ID signature and notarization at any time:
 
 ```bash
 spctl --assess --type execute -vv /Applications/Enzo.app
