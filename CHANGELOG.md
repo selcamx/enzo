@@ -7,6 +7,36 @@ All notable changes to **Enzo for Mac** (`v2.0.0` and later). Every release is s
 
 ---
 
+## [v2.0.12](https://github.com/selcamx/enzo/releases/tag/v2.0.12) — 2026-12-02
+
+### New
+
+- **Meeting notes workspace.** Open any meeting’s notes, action items, scratchpad, and transcript beside Chat or full screen.
+- **Custom instructions and pinned sources.** Set global Chat instructions in Settings › Chat and pin key files or folders to any project.
+- **Meeting-triggered and quiet Loops.** Run Loops after matching meetings, draft them in plain English, or skip runs when nothing changed.
+- **Richer meeting briefs.** Upcoming meeting briefs now surface past topics, open tasks, and shared threads with attendees.
+
+### Improved
+
+- **Speak cards and multi-select.** Expanded recording cards flow straight from waveform to transcript with a cleaner multi-select bar.
+- **Sidebar and chat filters.** Switch between Chats and Projects in the sidebar, and filter Speak or Chats by type, source, and tags.
+- **Page-aware Help and guides.** Open the guide for your current page from the sidebar footer, with dedicated Speak, Library, and People articles.
+- **Leave a review in Enzo.** Share, edit, or remove a verified review directly from Help or About without leaving the app.
+- **Streamlined Settings and Storage.** Chat gets its own Settings page, local models live under Storage › Models, and Safari and Firefox privacy sits in one switch.
+- **Direct inline renaming.** Click any chat, project, loop, or recording title directly to rename it in place without extra buttons.
+- **Smoother Island and automatic Ghost mode.** The Island glides into Live calls smoothly, and Ghost mode hides Enzo automatically when sharing your screen.
+- **Crisp exterior hover tips.** Hover tips across the Notch, Island, sidebar, and popovers now float outside panels without clipping.
+- **People, Feedback, and warm surfaces.** Refined voice sample playback and merge flows in People, redesigned dark-mode Feedback, and lifted menu contrast across the app.
+
+### Fixed
+
+- **Low-memory resilience and search repair.** Background indexing yields cleanly during macOS low-memory warnings, and an early 2.0.11 search index issue repairs automatically.
+- **Sign-in and setup completion.** Fixed a rare sign-in handoff race and made finishing setup reliable even while models download.
+- **Smooth scrolling in Speak.** Fixed layout feedback loops when resizing or scrolling long recording lists in Speak.
+- **Switching meetings while editing notes.** Fixed switching between meetings quickly so unsaved personal notes always stay on the right meeting.
+
+---
+
 ## [v2.0.11](https://github.com/selcamx/enzo/releases/tag/v2.0.11) — 2026-11-29
 
 ### New
