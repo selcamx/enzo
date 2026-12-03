@@ -11,12 +11,14 @@
 
 | Planned Feature | What it unlocks | Track & Vote |
 | :-- | :-- | :-- |
+| **Opt-in meeting & transcript sharing** | Stay 100% local by default; when you click Share on a specific meeting, generate a clean, revocable link to its notes, action items, or transcript. | [#15](https://github.com/selcamx/enzo/issues/15) |
 | **Direct Google Calendar & Gmail** | Connect Gmail & Google Calendar directly in Apps (beyond Apple Mail/Calendar sync) for search, editable Gmail reply drafts, and event proposals. | [#10](https://github.com/selcamx/enzo/issues/10) |
 | **Slack connector** | Search Slack channels and DMs alongside your meetings, Recall, and Mail, with reply drafts confirmed before sending. | [#11](https://github.com/selcamx/enzo/issues/11) |
 | **Microsoft 365 connector** | Connect work and school Outlook Mail, Outlook Calendar, and Microsoft Teams chats with confirmation-gated drafts and event updates. | [#12](https://github.com/selcamx/enzo/issues/12) |
+| **Enzo for iOS** | Bring fast dictation, in-person meeting recording, and your assistant to iPhone alongside your Mac. | [#16](https://github.com/selcamx/enzo/issues/16) |
+| **Enzo for Windows** | Bring Enzo’s fast local dictation, bot-free meeting notes, and assistant workflows to Windows PCs. | [#17](https://github.com/selcamx/enzo/issues/17) |
 | **Custom meeting note templates** | Choose or define structured post-meeting formats for 1:1s, customer calls, engineering syncs, interviews, and lectures. | [#13](https://github.com/selcamx/enzo/issues/13) |
 | **More offline speech languages** | Expand on-device speech recognition beyond the 25 European languages supported today, prioritized by community votes. | [#14](https://github.com/selcamx/enzo/issues/14) |
-| **Deeper local context graph** | Connect people, projects, recurring topics, and open commitments locally on your Mac so pre-call briefs, Chat, and Loops get sharper over time. | [Discussions](https://github.com/selcamx/enzo/discussions) |
 
 ---
 
