@@ -46,6 +46,7 @@
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#architecture--privacy">Architecture</a> &nbsp;·&nbsp;
   <a href="#how-enzo-compares">Compare</a> &nbsp;·&nbsp;
+  <a href="#roadmap">Roadmap</a> &nbsp;·&nbsp;
   <a href="#install--requirements">Install</a> &nbsp;·&nbsp;
   <a href="#pricing">Pricing</a> &nbsp;·&nbsp;
   <a href="#support--community">Support</a>
@@ -112,12 +113,25 @@ Opt-in local timeline of active window text encrypted on your Mac — never scre
 
 <br>
 
-### 4. Chat, Projects & Loops across 11 connected apps
+### 4. Chat & Projects across 11 connected apps
 
-Press **Right `⌘`** over any app to ask across your meetings, Recall, attached files (PDF, Office, images), and **Apple Mail, Calendar, Messages, Notes, Reminders, Contacts, Folders, Notion, and local Claude Code, Codex & Gemini CLI sessions**. Group work into **Projects**, use `/` commands and `@` mentions, or automate recurring briefs with **Loops** — every answer cites its sources, replies open as editable Mail drafts, and nothing is sent or changed without your click.
+Press **Right `⌘`** over any app to ask across your meetings, Recall, attached files (PDF, Office, images), and **Apple Mail, Calendar, Messages, Notes, Reminders, Contacts, Folders, Notion, and local Claude Code, Codex & Gemini CLI sessions**. Group work into **Projects**, use `/` commands and `@` mentions — every answer cites its sources, replies open as editable Mail drafts, and nothing is sent or changed without your click.
 
 <p align="center">
   <img src=".github/readme/chat.webp" width="640" alt="Chat answering “When does Juno need the quote?” from an email and a call’s transcript, above the apps Enzo can read">
+</p>
+
+<br>
+
+### 5. Loops with the answer already waiting
+
+Turn recurring questions into **Loops** — describe a schedule in plain English (*Every weekday*, *Through the day*, or *After meetings*) with **Only answer when there’s news** so Enzo stays quiet unless something needs your attention.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/loops-dark.webp">
+    <img src=".github/readme/loops-light.webp" width="640" alt="Enzo Loops page showing scheduled recurring briefs and answers">
+  </picture>
 </p>
 
 <br>
@@ -156,6 +170,24 @@ Audio, transcripts, voiceprints, chats, and Recall stay encrypted in `~/Library/
 | **Paid starting price** | **$10/mo** *($8.33/mo yr)* | $25 one-time | $8.49/mo | From $12/mo | $14/mo | Free |
 
 [See the full 15-app Mac comparison matrix →](https://tryenzo.ai/compare) &nbsp;·&nbsp; [Raw M4 benchmark data →](https://tryenzo.ai/benchmark)
+
+<br>
+
+---
+
+## Roadmap
+
+<p align="center">
+  <a href="ROADMAP.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/readme/roadmap-dark.svg">
+      <img src=".github/readme/roadmap-light.svg" width="100%" alt="Enzo shipping timeline and roadmap showing 12 releases shipped in November 2026, v2.0.12 in QA, and upcoming connectors and templates">
+    </picture>
+  </a>
+</p>
+
+**Navigate:** [Full vertical timeline (`ROADMAP.md`)](ROADMAP.md) &nbsp;·&nbsp; [All releases (`CHANGELOG.md`)](CHANGELOG.md)  
+**Vote with 👍:** [Google Calendar & Gmail (#10)](https://github.com/selcamx/enzo/issues/10) · [Slack (#11)](https://github.com/selcamx/enzo/issues/11) · [Microsoft 365 (#12)](https://github.com/selcamx/enzo/issues/12) · [Meeting templates (#13)](https://github.com/selcamx/enzo/issues/13) · [More languages (#14)](https://github.com/selcamx/enzo/issues/14)
 
 <br>
 
