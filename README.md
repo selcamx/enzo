@@ -187,7 +187,7 @@ Audio, transcripts, voiceprints, chats, and Recall stay encrypted in `~/Library/
 </p>
 
 **Navigate:** [Full timeline (`ROADMAP.md`)](ROADMAP.md) &nbsp;·&nbsp; [All releases (`CHANGELOG.md`)](CHANGELOG.md)  
-**Vote with 👍:** [Meeting sharing (#15)](https://github.com/selcamx/enzo/issues/15) · [Google (#10)](https://github.com/selcamx/enzo/issues/10) · [Slack (#11)](https://github.com/selcamx/enzo/issues/11) · [Microsoft 365 (#12)](https://github.com/selcamx/enzo/issues/12) · [iOS (#16)](https://github.com/selcamx/enzo/issues/16) · [Windows (#17)](https://github.com/selcamx/enzo/issues/17) · [Templates (#13)](https://github.com/selcamx/enzo/issues/13) · [Languages (#14)](https://github.com/selcamx/enzo/issues/14)
+**Vote with 👍:** [Meeting sharing (#15)](https://github.com/selcamx/enzo/issues/15) · [Google (#10)](https://github.com/selcamx/enzo/issues/10) · [Slack (#11)](https://github.com/selcamx/enzo/issues/11) · [Microsoft 365 (#12)](https://github.com/selcamx/enzo/issues/12) · [iOS (#16)](https://github.com/selcamx/enzo/issues/16) · [Windows (#17)](https://github.com/selcamx/enzo/issues/17) · [Android (#18)](https://github.com/selcamx/enzo/issues/18) · [Templates (#13)](https://github.com/selcamx/enzo/issues/13) · [Languages (#14)](https://github.com/selcamx/enzo/issues/14)
 
 <br>
 
