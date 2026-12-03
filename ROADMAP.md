@@ -2,6 +2,7 @@
 
 **2,908 commits · 34 signed Mac releases · ~348,000 lines of native Swift** since the first commit on **October 25, 2025**. Every release is signed, Apple-notarized, and delivered automatically via Sparkle (and via `brew install --cask selcamx/tap/enzo`).
 
+- **Interactive web timeline:** [tryenzo.ai/roadmap](https://tryenzo.ai/roadmap)
 - **Vote on upcoming features:** React with 👍 on any open [feature request](https://github.com/selcamx/enzo/issues?q=is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc) or share workflows in [Discussions](https://github.com/selcamx/enzo/discussions).
 - **Full release notes:** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/selcamx/enzo/releases) · [tryenzo.ai/releases](https://tryenzo.ai/releases)
 
