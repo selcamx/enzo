@@ -181,7 +181,7 @@ Audio, transcripts, voiceprints, chats, and Recall stay encrypted in `~/Library/
   <a href="ROADMAP.md">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/readme/roadmap-dark.svg">
-      <img src=".github/readme/roadmap-light.svg" width="100%" alt="Enzo shipping timeline and roadmap showing 12 releases shipped in November 2026, v2.0.12 in QA, and upcoming connectors and templates">
+      <img src=".github/readme/roadmap-light.svg" width="100%" alt="Enzo shipping timeline and roadmap showing 34 signed Mac releases since March 2026, v2.0.12 in QA, and upcoming connectors and templates">
     </picture>
   </a>
 </p>
