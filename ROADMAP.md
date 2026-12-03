@@ -1,6 +1,6 @@
 # Enzo Roadmap & Shipping Timeline
 
-**34 signed Mac releases since March 2026** — 22 foundation releases (`v1.0.0`–`v1.5.4`, shipped as Chirp) followed by Enzo 2.0 and 12 rapid updates in November 2026 alone. Every release is signed, Apple-notarized, and delivered automatically via Sparkle (and via `brew install --cask selcamx/tap/enzo`).
+**2,908 commits · 34 signed Mac releases · ~348,000 lines of native Swift** since the first commit on **October 25, 2025**. Every release is signed, Apple-notarized, and delivered automatically via Sparkle (and via `brew install --cask selcamx/tap/enzo`).
 
 - **Vote on upcoming features:** React with 👍 on any open [feature request](https://github.com/selcamx/enzo/issues?q=is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc) or share workflows in [Discussions](https://github.com/selcamx/enzo/discussions).
 - **Full release notes:** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/selcamx/enzo/releases) · [tryenzo.ai/releases](https://tryenzo.ai/releases)
@@ -29,7 +29,7 @@
 
 ---
 
-## Enzo 2.0 Timeline (November 2026 — 12 Releases)
+## Enzo 2.0 Timeline (November 2026 — 12 Releases · 539 Commits)
 
 ### Nov 29, 2026 — [`v2.0.11`](https://github.com/selcamx/enzo/releases/tag/v2.0.11) *(Current)*
 - **Projects in Chat** — Group chats, recordings, files, and people into shared-context projects.
@@ -65,9 +65,19 @@
 
 ---
 
-## Foundation Era (March – July 2026 — 22 Releases as Chirp)
+## The v2.0 Rebuild — Why v1 Became v2 (Jul – Oct 2026 · 1,600 Commits)
 
-Before expanding into the full Enzo 2.0 assistant workspace, Enzo’s core local speech, meeting capture, and voiceprint engine was built and battle-tested across 22 public Mac releases (`v1.0.0`–`v1.5.4`, shipped under the original name Chirp):
+Over half of Enzo’s entire commit history (`1,600` commits across 3.5 months — peaking at `1,047` commits in October 2026) went into transforming a fast dictation and meeting recorder (`v1`) into a complete local-first personal Mac assistant (`v2`):
+
+- **Encrypted Recall memory** — Zero-screenshot local screen text indexing with automatic redaction of secrets, passwords, API keys, and private browser windows.
+- **Native Swift Chat & 11 app connectors** — Built-in tool loop inside the Mac app reading your meetings, Recall, files, and connected Mac apps with clickable citations and confirmation-gated drafts.
+- **Loops & Floating Island** — Scheduled plain-English recurring checks plus a movable floating island for external monitors and non-notch Macs.
+
+---
+
+## Foundation Era (Mar – Jul 2026 — 22 Releases as Chirp · 691 Commits)
+
+Before expanding into the Enzo 2.0 assistant workspace, Enzo’s core local speech, meeting capture, and voiceprint engine was built and battle-tested across 22 public Mac releases (`v1.0.0`–`v1.5.4`, shipped under the original name Chirp), preceded by **83 R&D commits** starting **October 25, 2025**:
 
 - **Jul 4 – Jul 13, 2026 — [`v1.5.3`](https://github.com/selcamx/enzo/releases/tag/v1.5.3) – [`v1.5.4`](https://github.com/selcamx/enzo/releases/tag/v1.5.4):** Redesigned notch UI, auto-stop when meetings end, browser call detection, speaker audio samples, and in-meeting microphone selection.
 - **Jun 19 – Jun 29, 2026 — [`v1.5.0`](https://github.com/selcamx/enzo/releases/tag/v1.5.0) – [`v1.5.2`](https://github.com/selcamx/enzo/releases/tag/v1.5.2):** Silent background updates, double-press recording activation, faster cold-start dictation, and macOS system audio capture polish.
