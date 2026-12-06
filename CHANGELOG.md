@@ -7,6 +7,34 @@ All notable changes to **Enzo for Mac** (`v2.0.0` and later). Every release is s
 
 ---
 
+## [v2.0.13](https://github.com/selcamx/enzo/releases/tag/v2.0.13) — 2026-12-07
+
+### New
+
+- **Story and Log in Recall.** Follow your day along a chronological Story tree synced with an interactive timeline bar, or browse a clean app Log.
+- **Notch on any screen edge.** Anchor the Notch flush to the top, bottom, left, or right edge of your screen alongside the Island.
+- **Recordings unified into Projects.** Organize recordings and chats together in Projects, with automatic migration of your existing Speak tags.
+- **Projects overview page.** Browse, search, and sort every project in one place by double-clicking Projects in the sidebar.
+
+### Improved
+
+- **Refined Notch and Island surfaces.** Redesigned Live, Notes, and Chat panels with an icons-and-words switcher, quick asks, amber pause state, and softer Island ring.
+- **Streamlined Speak live card and Record menu.** Start Solo or Meeting recordings from a compact waveform menu, with click-to-pause and hold-to-end timer controls on the live card.
+- **Faster, steadier live transcripts.** Live words appear sooner and settle cleanly across Solo dictation, meetings, and Chat voice input.
+- **Smart clipboard fallback when pasting.** Dictating outside a text box skips the macOS error beep, keeps your words copied, and notifies you in the notch.
+- **Borderless Project workspace.** Open any project to switch between Chats and Recordings beside a clean Instructions and Context rail.
+- **Cleaner sidebar, menu bar, and Usage.** Balanced sidebar icons, decluttered the footer and Help menu, surfaced daily background AI usage, and renamed Enzo Help to Enzo Guide.
+- **Sharper search matching.** Searching chats and transcripts handles contractions, symbols, and project filters accurately without false matches.
+
+### Fixed
+
+- **Notch edge resize, Island settle, and Dock clearance.** Fixed resize targets, side-Dock spacing, and Island Chat collapsing cleanly back to the bare floating ring.
+- **Microphone submenu lag in the menu bar.** Fixed hover lag and submenu flipping when opening the Microphone menu from the menu bar.
+- **Editing meeting notes while saving.** Fixed background saves in Your notes resetting the cursor or undo history while typing.
+- **Nested menus and keyboard tab activation.** Fixed nested popovers inside anchored menus and prevented a crash when activating sidebar tabs from the keyboard.
+
+---
+
 ## [v2.0.12](https://github.com/selcamx/enzo/releases/tag/v2.0.12) — 2026-12-02
 
 ### New
