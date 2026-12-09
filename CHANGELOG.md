@@ -7,6 +7,30 @@ All notable changes to **Enzo for Mac** (`v2.0.0` and later). Every release is s
 
 ---
 
+## [v2.0.14](https://github.com/selcamx/enzo/releases/tag/v2.0.14) — 2026-12-08
+
+### New
+
+- **Invite friends for a free month.** Share your personal invite link or send an email from the Help menu to give a month of Plus and earn a month free.
+- **Faster, smoother app everywhere.** Tab switching, window resizing, scrolling, hover states, and typing in long chats stay instant across Chat, Recall, and Speak.
+- **Unified Contact sheet with screenshots.** Report a bug, suggest a feature, or message support privately from one sheet, with screenshot pasting and file attachments.
+- **Refined themes and flush title bar.** All six themes carry deeper contrast and cleaner surfaces, with Sidebar, Search, and Back/Forward anchored together so tabs stay put when collapsing the sidebar.
+
+### Improved
+
+- **Unified notification cards and toasts.** Moment alerts, prompt cards, and in-app toasts share one clean card style, with balanced multi-line messages on all four Notch and Island edges.
+- **Crisper Speak cards and day dates.** Collapsed recordings sit on lifted cards with subtle dividers, and relative headers like Today and Yesterday now show their calendar date.
+- **Cleaner sidebar and Help menu.** Primary navigation rows sit on tighter, even spacing with crisp active pills, and Help opens neatly from the account menu and menu bar.
+- **Complimentary plan welcome.** Receiving a complimentary plan now opens an in-app welcome card showing your included features and end date.
+
+### Fixed
+
+- **Tooltips bleeding through popups and menus.** Fixed background hover tooltips appearing over open welcome cards, search, confirm dialogs, anchored menus, and floating panels.
+- **Single-line row spacing in Chats.** Fixed single-line conversations in the Chats library rendering with cramped vertical padding.
+- **Sidebar Help submenu alignment.** Fixed the sidebar Help flyout misaligning vertically against the account menu.
+
+---
+
 ## [v2.0.13](https://github.com/selcamx/enzo/releases/tag/v2.0.13) — 2026-12-07
 
 ### New
