@@ -198,11 +198,18 @@ Or **[download the signed DMG](https://tryenzo.ai/download?from=github_readme)**
 
 ## Pricing
 
-- **Free** — Unlimited offline dictation, 30 meeting min/wk, 7-day Memory & Chat *(older days stay encrypted on your Mac)*, speaker ID, weekly AI, and all 11 connected apps.
-- **Plus · $10/mo** *($100/yr)* — 240 meeting min/wk, full Memory & Chat history, 5× Free’s AI, Low/Medium/High effort, and Loops.
-- **Pro · $20/mo** *($200/yr)* — Unlimited meetings, 20× Free’s AI, and High-effort Loops.
+| | **Free** | **Plus** | **Pro** |
+| :-- | :-: | :-: | :-: |
+| **Price** | **$0** | **$10/mo** *($100/yr)* | **$20/mo** *($200/yr)* |
+| **Offline dictation** | Unlimited | Unlimited | Unlimited |
+| **Bot-free meetings** | 30 min / week | 240 min / week | Unlimited |
+| **Memory & Chat history** | Last 7 days *(older saved locally)* | Full history | Full history |
+| **Weekly AI** | Included | 5× Free’s AI | 20× Free’s AI |
+| **Chat effort** | Low | Low, Medium & High | Low, Medium & High |
+| **Scheduled Loops** | — | ✓ | ✓ *(+ High-effort)* |
+| **11 apps, speaker ID & Ghost mode** | ✓ | ✓ | ✓ |
 
-No credit card to start, **14-day one-click refund** in-app. [Compare plans →](https://tryenzo.ai/pricing)
+No credit card to start · **14-day one-click refund** in the app · Cancel anytime · [Compare plans →](https://tryenzo.ai/pricing)
 
 <br>
 
