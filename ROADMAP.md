@@ -1,6 +1,6 @@
 # Enzo Roadmap & Shipping Timeline
 
-**2,908 commits · 34 signed Mac releases · ~348,000 lines of native Swift** since the first commit on **October 25, 2025**. Every release is signed, Apple-notarized, and delivered automatically via Sparkle (and via `brew install --cask selcamx/tap/enzo`).
+**3,060 commits · 37 signed Mac releases · ~350,000 lines of native Swift** since the first commit on **October 25, 2025**. Every release is signed, Apple-notarized, and delivered automatically via Sparkle (and via `brew install --cask selcamx/tap/enzo`).
 
 - **Interactive web timeline:** [tryenzo.ai/roadmap](https://tryenzo.ai/roadmap)
 - **Vote on upcoming features:** React with 👍 on any open [feature request](https://github.com/selcamx/enzo/issues?q=is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc) or share workflows in [Discussions](https://github.com/selcamx/enzo/discussions).
@@ -24,47 +24,40 @@
 
 ---
 
-## Finishing Now (`v2.0.12` — in QA)
+## Enzo 2.0 Timeline (Nov – Dec 2026 — 15 Releases · 733 Commits)
 
-- **Meeting notes workspace** — Open any meeting’s summary, your scratchpad notes, action items, and transcript beside Chat or full screen.
+### Dec 8, 2026 — [`v2.0.14`](https://github.com/selcamx/enzo/releases/tag/v2.0.14) *(Current)*
+- **Invite friends for a free month** — Share your personal invite link or email from the Help menu to give a month of Plus and earn a month free.
+- **Unified Contact sheet with screenshots** — Report a bug, suggest a feature, or message support privately from one sheet, with screenshot pasting and file attachments.
+- **Refined themes, flush title bar & speed pass** — Deeper contrast across all six themes, anchored toolbar controls, crisp Speak cards, unified notification cards, and instant tab switching and scrolling.
+
+### Dec 7, 2026 — [`v2.0.13`](https://github.com/selcamx/enzo/releases/tag/v2.0.13)
+- **Story & Log in Recall** — Follow your day along a chronological Story tree synced with an interactive timeline bar, or browse a clean app Log.
+- **Notch on any screen edge** — Anchor the Notch flush to the top, bottom, left, or right edge of your screen alongside the Floating Island.
+- **Recordings unified into Projects** — Organize recordings and chats together inside borderless Project workspaces, with redesigned Notch/Island Live · Notes · Chat panels and smart clipboard fallback.
+
+### Dec 2, 2026 — [`v2.0.12`](https://github.com/selcamx/enzo/releases/tag/v2.0.12)
+- **Meeting notes workspace** — Open any meeting’s summary, scratchpad notes, action items, and transcript beside Chat or full screen.
 - **Custom instructions & pinned project sources** — Set global Chat instructions in `Settings › Chat` and pin key files or folders directly to any Project.
-- **Meeting-triggered Loops & richer pre-call briefs** — Automatically run Loops after meetings matching specific people, projects, or title keywords; upcoming meeting briefs surface past topics, open tasks, and shared threads with attendees.
-- **Sidebar, filters & native polish** — Chats/Projects sidebar switcher, Speak and Chat filtering by type/source/tags, direct inline renaming everywhere, smoother Island-to-Live transitions, exterior hover tips, and streamlined Settings (`Storage › Models`).
+- **Meeting-triggered & quiet Loops** — Run Loops automatically after matching meetings, skip runs when nothing changed, and get richer pre-call attendee briefs.
 
----
-
-## Enzo 2.0 Timeline (November 2026 — 12 Releases · 539 Commits)
-
-### Nov 29, 2026 — [`v2.0.11`](https://github.com/selcamx/enzo/releases/tag/v2.0.11) *(Current)*
+### Nov 29, 2026 — [`v2.0.11`](https://github.com/selcamx/enzo/releases/tag/v2.0.11)
 - **Projects in Chat** — Group chats, recordings, files, and people into shared-context projects.
 - **Notion & coding agent apps** — Connect Notion, Claude Code, Codex, and Gemini CLI in Apps to search pages and local sessions.
-- **Live meeting scratchpad** — Jot notes in the notch or main window during a call to steer Enzo’s summary and action items.
-- **Personal vocabulary** — Add custom names, terms, and spoken aliases in `Settings › Recording`.
-- **Loops, `/` commands & `@` mentions** — Renamed Routines to Loops with plain-English schedules, added `/` prompts & `@` source pinning, collapsible icon rail, Glass sounds, inline mic meter, and [Homebrew Tap](https://github.com/selcamx/homebrew-tap).
+- **Live meeting scratchpad & Personal vocabulary** — Jot notes during calls to steer summaries and add custom names, terms, and spoken aliases.
+- **Loops, `/` commands & `@` mentions** — Plain-English recurring Loops, `/` prompts, `@` source pinning, collapsible icon rail, and [Homebrew Tap](https://github.com/selcamx/homebrew-tap).
 
-### Nov 21, 2026 — [`v2.0.10`](https://github.com/selcamx/enzo/releases/tag/v2.0.10)
-- **Benchmarked M4 speed** — Verified `50–100 ms` local transcription (`1.13%` WER, `87 MB` idle RAM) across 149 runs against 7 Mac rivals ([tryenzo.ai/benchmark](https://tryenzo.ai/benchmark)).
-- **Speak record controls & Creator Program** — Cleaner split Solo/Meet record control, inline rename on meeting cards, and Creator Program in Settings.
-
-### Nov 20, 2026 — [`v2.0.9`](https://github.com/selcamx/enzo/releases/tag/v2.0.9)
-- **Ghost mode** — Automatically hides Enzo’s windows, cards, notch, and island during screen shares.
-- **Speak stats & month view** — Track dictated words, speaking pace, time saved over typing, and monthly activity bars.
-- **Meeting notes in your language** — Post-meeting summaries and action items match the language spoken in the meeting.
-- **People & speed pass** — Voice clip playback/reset on People profiles, cleaner pause joins and call echo suppression, smoother Island wake animation, and instant window reopen/search.
+### Nov 20 – 21, 2026 — [`v2.0.9`](https://github.com/selcamx/enzo/releases/tag/v2.0.9) · [`v2.0.10`](https://github.com/selcamx/enzo/releases/tag/v2.0.10)
+- **Benchmarked M4 speed** — Verified `50–100 ms` local transcription (`1.13%` WER, `87 MB` idle RAM) across 149 unattended runs against 7 Mac rivals ([tryenzo.ai/benchmark](https://tryenzo.ai/benchmark)).
+- **Ghost mode & multilingual notes** — Automatically hides Enzo during screen shares, tracks Speak stats, and writes post-meeting notes in the meeting’s language.
 
 ### Nov 13 – 14, 2026 — [`v2.0.6`](https://github.com/selcamx/enzo/releases/tag/v2.0.6) · [`v2.0.7`](https://github.com/selcamx/enzo/releases/tag/v2.0.7) · [`v2.0.8`](https://github.com/selcamx/enzo/releases/tag/v2.0.8)
-- **Actionable Chat** — Next-step confirmation cards, inline transcripts inside Chat, and direct Mail draft previews.
-- **Allowances, usage & updates** — Matched Solo/Meet/AI meters across sidebar, notch, and menu bar; silent update checks on launch; one-click 14-day refund flow in Billing; distinct keycap styling across shortcuts.
+- **Actionable Chat & unified usage** — Next-step confirmation cards, inline transcripts inside Chat, direct Mail draft previews, and one-click 14-day refund flow in Billing.
 
-### Nov 9 – 10, 2026 — [`v2.0.4`](https://github.com/selcamx/enzo/releases/tag/v2.0.4) · [`v2.0.5`](https://github.com/selcamx/enzo/releases/tag/v2.0.5)
-- **Floating Island** — Movable floating island option for external monitors and Macs without a camera notch.
-- **Recording chats & People pages** — Open dedicated chats anchored to any recording, per-person People pages, Work/Personal/School presets, inline microphone picker, and drag-and-drop file attachments in Chat.
+### Nov 3 – 10, 2026 — [`v2.0.2`](https://github.com/selcamx/enzo/releases/tag/v2.0.2) · [`v2.0.3`](https://github.com/selcamx/enzo/releases/tag/v2.0.3) · [`v2.0.4`](https://github.com/selcamx/enzo/releases/tag/v2.0.4) · [`v2.0.5`](https://github.com/selcamx/enzo/releases/tag/v2.0.5)
+- **Floating Island & cited Chat** — Movable floating island, clickable source citations, People voice profiles, drag-and-drop file attachments, and Safari/Firefox call capture.
 
-### Nov 3 – 5, 2026 — [`v2.0.2`](https://github.com/selcamx/enzo/releases/tag/v2.0.2) · [`v2.0.3`](https://github.com/selcamx/enzo/releases/tag/v2.0.3)
-- **Cited Chat & transparent steps** — Watch Chat’s search steps live and click every cited email, transcript, file, or Recall entry.
-- **Browser call capture & Solo/Meet switching** — One-click meeting capture for Safari and Firefox calls, automatic detection when a second voice enters the room, and hold-to-switch Solo/Meet.
-
-### Nov 1, 2026 — [`v2.0.0`](https://github.com/selcamx/enzo/releases/tag/v2.0.0) · [`v2.0.1`](https://github.com/selcamx/enzo/releases/tag/v2.0.1)
+### Nov 1 – 2, 2026 — [`v2.0.0`](https://github.com/selcamx/enzo/releases/tag/v2.0.0) · [`v2.0.1`](https://github.com/selcamx/enzo/releases/tag/v2.0.1)
 - **Enzo 2.0 launch** — Ground-up native SwiftUI workspace on Apple Silicon uniting offline dictation across 25 European languages, bot-free meetings with local speaker ID, opt-in encrypted zero-screenshot **Recall**, and **Chat** across connected Mac apps.
 
 ---
@@ -81,11 +74,8 @@ Over half of Enzo’s entire commit history (`1,600` commits across 3.5 months �
 
 ## Foundation Era (Mar – Jul 2026 — 22 Releases as Chirp · 691 Commits)
 
-Before expanding into the Enzo 2.0 assistant workspace, Enzo’s core local speech, meeting capture, and voiceprint engine was built and battle-tested across 22 public Mac releases (`v1.0.0`–`v1.5.4`, shipped under the original name Chirp), preceded by **83 R&D commits** starting **October 25, 2025**:
+Before expanding into the Enzo 2.0 assistant workspace, Enzo’s core local speech, meeting capture, and voiceprint engine was built and battle-tested across 22 public Mac releases (`v1.0.0`–`v1.5.4`, shipped under the original name Chirp), preceded by **67 R&D commits** starting **October 25, 2025**:
 
-- **Jul 4 – Jul 13, 2026 — [`v1.5.3`](https://github.com/selcamx/enzo/releases/tag/v1.5.3) – [`v1.5.4`](https://github.com/selcamx/enzo/releases/tag/v1.5.4):** Redesigned notch UI, auto-stop when meetings end, browser call detection, speaker audio samples, and in-meeting microphone selection.
-- **Jun 19 – Jun 29, 2026 — [`v1.5.0`](https://github.com/selcamx/enzo/releases/tag/v1.5.0) – [`v1.5.2`](https://github.com/selcamx/enzo/releases/tag/v1.5.2):** Silent background updates, double-press recording activation, faster cold-start dictation, and macOS system audio capture polish.
-- **Jun 6 – Jun 12, 2026 — [`v1.4.7`](https://github.com/selcamx/enzo/releases/tag/v1.4.7) – [`v1.4.9`](https://github.com/selcamx/enzo/releases/tag/v1.4.9):** Cross-call voice learning and auto-named speakers, overlapping-speech handling, Speaker Library, interrupted-recording recovery, and customizable recording keys.
-- **Apr 19 – May 24, 2026 — [`v1.4.0`](https://github.com/selcamx/enzo/releases/tag/v1.4.0) – [`v1.4.6`](https://github.com/selcamx/enzo/releases/tag/v1.4.6):** Auto-record meetings, full history search and audio playback, mid-dictation punctuation, collapsible sidebar, reworked onboarding, and in-app feedback.
-- **Mar 27 – Apr 7, 2026 — [`v1.2.0`](https://github.com/selcamx/enzo/releases/tag/v1.2.0) – [`v1.3.2`](https://github.com/selcamx/enzo/releases/tag/v1.3.2):** Multi-speaker diarization (3+ speakers), speaker profiles, unlimited recording length, automatic Spotify/Apple Music pause while dictating, and notch status indicators.
-- **Mar 16 – Mar 19, 2026 — [`v1.0.0`](https://github.com/selcamx/enzo/releases/tag/v1.0.0) – [`v1.1.0`](https://github.com/selcamx/enzo/releases/tag/v1.1.0):** First public Mac release — on-device Apple Silicon dictation (Solo Mode), local Meeting Mode with system audio capture, re-transcription, and notch winglets.
+- **Jun 19 – Jul 13, 2026 — [`v1.5.0`](https://github.com/selcamx/enzo/releases/tag/v1.5.0) – [`v1.5.4`](https://github.com/selcamx/enzo/releases/tag/v1.5.4):** Redesigned notch UI, auto-stop when meetings end, browser call detection, speaker audio samples, silent updates, and in-meeting microphone selection.
+- **Apr 19 – Jun 12, 2026 — [`v1.4.0`](https://github.com/selcamx/enzo/releases/tag/v1.4.0) – [`v1.4.9`](https://github.com/selcamx/enzo/releases/tag/v1.4.9):** Cross-call voice learning and auto-named speakers, overlapping-speech handling, Speaker Library, auto-record meetings, and full history search.
+- **Mar 16 – Apr 7, 2026 — [`v1.0.0`](https://github.com/selcamx/enzo/releases/tag/v1.0.0) – [`v1.3.2`](https://github.com/selcamx/enzo/releases/tag/v1.3.2):** First public Mac release — on-device Apple Silicon dictation (Solo Mode), local Meeting Mode with system audio capture, 3+ speaker diarization, and notch winglets.

@@ -4,7 +4,7 @@ Need help setting up Enzo, reporting a bug, or asking about your account? Here i
 
 ## Inside the Enzo app (fastest for bugs)
 
-Choose **Help › Send Feedback…** in the macOS menu bar. It files an issue here automatically with your Enzo version and macOS details, sends sanitized local diagnostics to us privately, and lets you opt into being credited by first name.
+Choose **Help › Contact…** in the macOS menu bar. It lets you report a bug, suggest a feature, or message support privately — with screenshot pasting, app and macOS versions, sanitized diagnostics, and optional first-name credit on public issues.
 
 ## Documentation & Guides
 

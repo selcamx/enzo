@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1024" viewBox="0 0 920 1024" role="img" aria-label="Enzo timeline and roadmap from October 2025 to 2027: 34 signed Mac releases, the v2.0 rebuild, v2.0.12 next, and upcoming sharing, connectors, iOS, and Windows">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="984" viewBox="0 0 920 984" role="img" aria-label="Enzo timeline and roadmap from October 2025 to 2027: 37 signed Mac releases, v2.0.14 current, the v2.0 rebuild, and upcoming sharing, connectors, iOS, Windows, and Android">
   <title>Enzo Timeline &amp; Roadmap</title>
 
-  <rect x="0.5" y="0.5" width="919" height="1023" rx="10" fill="#0D1117" stroke="#262C34" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="919" height="983" rx="10" fill="#0D1117" stroke="#262C34" stroke-width="1"/>
 
-  <!-- ═══════════════════════════════════════════════════════════════ -->
-  <!-- CLEAN HEADER + SINGLE ACTIVITY STRIP (NO LEGEND NEEDED)         -->
-  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- HEADER + MONTHLY ACTIVITY STRIP -->
   <text x="40" y="38" fill="#EEF1F4" font-family="Georgia, 'New York', 'Newsreader', 'Times New Roman', serif" font-size="22" font-weight="500" letter-spacing="-0.3">Timeline &amp; Roadmap</text>
-  <text x="40" y="59" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">34 signed Mac releases since March 2026 · Built continuously since October 2025</text>
-  <text x="880" y="37" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">2,908 updates · Monthly pace</text>
+  <text x="40" y="59" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">37 signed Mac releases since March 2026 · Built continuously since October 2025</text>
+  <text x="880" y="37" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">3,060 updates · Monthly pace</text>
 
   <rect x="54.0" y="145.0" width="28.0" height="3.0" rx="2" fill="#2D343E"/>
   <text x="68.0" y="166" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">Oct ’25</text>
@@ -38,37 +36,34 @@
   <text x="740.0" y="166" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">Oct</text>
   <rect x="782.0" y="118.3" width="28.0" height="29.7" rx="2" fill="#3EB8AE"/>
   <text x="796.0" y="166" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">Nov</text>
-  <rect x="838.0" y="145.0" width="28.0" height="3.0" rx="2" fill="#3EB8AE"/>
+  <rect x="838.0" y="138.5" width="28.0" height="9.5" rx="2" fill="#3EB8AE"/>
   <text x="852.0" y="166" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">Dec</text>
   <line x1="40" y1="149" x2="880" y2="149" stroke="#21262D" stroke-width="1"/>
   <text x="460.0" y="114" text-anchor="middle" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">v1 · 22 releases</text>
   <text x="740.0" y="84" text-anchor="middle" fill="#7CE5DA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">v2.0 rebuild (1,600 commits)</text>
-  <text x="824.0" y="110" text-anchor="middle" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10">v2 · 12 releases</text>
+  <text x="836.0" y="110" text-anchor="middle" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10">v2 · 15 releases</text>
 
   <line x1="40" y1="186" x2="880" y2="186" stroke="#21262D" stroke-width="1"/>
 
-  <!-- ═══════════════════════════════════════════════════════════════ -->
-  <!-- ONE SIMPLE VERTICAL SPINE (HOLLOW = UPCOMING · FILLED = SHIPPED)-->
-  <!-- ═══════════════════════════════════════════════════════════════ -->
-  <!-- Dashed upcoming line: top -> Current v2.0.11 -->
-  <line x1="56" y1="208" x2="56" y2="466" stroke="#5D6673" stroke-width="1.8" stroke-dasharray="3 5"/>
-  <!-- Solid active line: Current v2.0.11 -> From v1 to v2 -->
-  <line x1="56" y1="466" x2="56" y2="690" stroke="#EEF1F4" stroke-width="1.8"/>
-  <!-- Solid muted past line: From v1 to v2 -> First commit -->
-  <line x1="56" y1="690" x2="56" y2="978" stroke="#5D6673" stroke-width="1.8"/>
+  <!-- VERTICAL SPINE (HOLLOW = UPCOMING · FILLED = SHIPPED) -->
+  <line x1="56" y1="208" x2="56" y2="398" stroke="#5D6673" stroke-width="1.8" stroke-dasharray="3 5"/>
+  <line x1="56" y1="398" x2="56" y2="650" stroke="#EEF1F4" stroke-width="1.8"/>
+  <line x1="56" y1="650" x2="56" y2="938" stroke="#5D6673" stroke-width="1.8"/>
 
-  <!-- ── UP NEXT (HOLLOW CIRCLE) ────────────────────────────────── -->
+  <!-- UP NEXT -->
   <circle cx="56" cy="230" r="6" fill="#0D1117" stroke="#8B949E" stroke-width="2"/>
   <text x="98" y="237" fill="#EEF1F4" font-family="Georgia, 'New York', 'Newsreader', 'Times New Roman', serif" font-size="21" font-weight="500" letter-spacing="-0.3">Up Next</text>
   <rect x="184" y="221" width="66" height="19" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
   <text x="217" y="234" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600">PLANNED</text>
   <text x="880" y="236" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Vote on GitHub Issues</text>
+
   <line x1="98" y1="258" x2="472" y2="258" stroke="#21262D" stroke-width="1"/>
   <text x="98" y="277" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Opt-in meeting &amp; transcript sharing</text>
   <text x="98" y="295" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Share clean, revocable links to notes or transcripts (#15)</text>
   <line x1="502" y1="258" x2="880" y2="258" stroke="#21262D" stroke-width="1"/>
   <text x="502" y="277" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Direct Google, Slack &amp; Microsoft 365</text>
   <text x="502" y="295" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Native Gmail, Calendar, Slack &amp; Outlook/Teams (#10–#12)</text>
+
   <line x1="98" y1="310" x2="472" y2="310" stroke="#21262D" stroke-width="1"/>
   <text x="98" y="329" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">iOS, Windows &amp; Android</text>
   <text x="98" y="347" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Planned expansion order: iOS (#16) → Windows (#17) → Android (#18)</text>
@@ -76,75 +71,79 @@
   <text x="502" y="329" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Custom templates &amp; more languages</text>
   <text x="502" y="347" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Tailored meeting formats (#13) &amp; more offline languages (#14)</text>
 
-  <!-- ── v2.0.12 NEXT RELEASE (COMPACT HOLLOW CIRCLE) ───────────── -->
-  <circle cx="56" cy="395" r="5" fill="#0D1117" stroke="#EEF1F4" stroke-width="2"/>
-  <text x="98" y="400" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">v2.0.12</text>
-  <rect x="166" y="385" width="90" height="19" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="211" y="398" text-anchor="middle" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600">NEXT RELEASE</text>
-  <text x="880" y="399" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Dec 2026 · Finishing QA</text>
-  <text x="98" y="422" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Meeting notes workspace · Global Chat instructions &amp; pinned project files · Meeting-triggered Loops &amp; richer briefs · Filters &amp; inline rename</text>
+  <!-- ENZO 2.0 (CURRENT · v2.0.14) -->
+  <circle cx="56" cy="398" r="10.5" fill="#12292C"/>
+  <circle cx="56" cy="398" r="6" fill="#4FD1C4" stroke="#0D1117" stroke-width="1.5"/>
+  <text x="98" y="405" fill="#EEF1F4" font-family="Georgia, 'New York', 'Newsreader', 'Times New Roman', serif" font-size="21" font-weight="500" letter-spacing="-0.3">Enzo 2.0.0 – 2.0.14</text>
+  <rect x="296" y="389" width="114" height="19" rx="4" fill="#12292C" stroke="#1F4F55" stroke-width="1"/>
+  <text x="353" y="402" text-anchor="middle" fill="#7CE5DA" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600">CURRENT · v2.0.14</text>
+  <text x="880" y="404" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Nov – Dec 2026 · 15 releases</text>
 
-  <!-- ── ENZO 2.0 (CURRENT SOLID TEAL DOT + DATED SUB-ROWS) ─────── -->
-  <circle cx="56" cy="466" r="10.5" fill="#12292C"/>
-  <circle cx="56" cy="466" r="6" fill="#4FD1C4" stroke="#0D1117" stroke-width="1.5"/>
-  <text x="98" y="473" fill="#EEF1F4" font-family="Georgia, 'New York', 'Newsreader', 'Times New Roman', serif" font-size="21" font-weight="500" letter-spacing="-0.3">Enzo 2.0.0 – 2.0.11</text>
-  <rect x="292" y="457" width="114" height="19" rx="4" fill="#12292C" stroke="#1F4F55" stroke-width="1"/>
-  <text x="349" y="470" text-anchor="middle" fill="#7CE5DA" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600">CURRENT · v2.0.11</text>
-  <text x="880" y="472" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Nov 2026 · 12 releases</text>
-  <line x1="98" y1="492" x2="472" y2="492" stroke="#21262D" stroke-width="1"/>
-  <text x="98" y="511" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Projects, Notion &amp; coding agents</text>
-  <text x="98" y="529" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Shared-context Projects plus Notion, Claude Code, Codex &amp; Gemini CLI</text>
-  <line x1="502" y1="492" x2="880" y2="492" stroke="#21262D" stroke-width="1"/>
-  <text x="502" y="511" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Loops, scratchpad &amp; Homebrew</text>
-  <text x="502" y="529" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Plain-English Loops, live call scratchpad, vocabulary &amp; brew install</text>
-  <circle cx="56" cy="566" r="3" fill="#4FD1C4" stroke="#0D1117" stroke-width="2"/>
-  <text x="98" y="570" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v2.0.9–10</text>
-  <text x="206" y="570" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Ghost mode on screen shares, Speak stats &amp; 50–100 ms M4 benchmark</text>
-  <text x="880" y="570" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Nov 20–21</text>
-  <circle cx="56" cy="594" r="3" fill="#4FD1C4" stroke="#0D1117" stroke-width="2"/>
-  <text x="98" y="598" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v2.0.6–8</text>
-  <text x="206" y="598" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Actionable Chat draft cards, inline transcripts &amp; unified usage meters</text>
-  <text x="880" y="598" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Nov 13–15</text>
-  <circle cx="56" cy="622" r="3" fill="#4FD1C4" stroke="#0D1117" stroke-width="2"/>
-  <text x="98" y="626" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v2.0.2–5</text>
-  <text x="206" y="626" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Floating Island, cited Chat steps, People profiles &amp; browser calls</text>
-  <text x="880" y="626" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Nov 4–10</text>
+  <line x1="98" y1="424" x2="472" y2="424" stroke="#21262D" stroke-width="1"/>
+  <text x="98" y="443" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Recall Story &amp; Log + any-edge Notch</text>
+  <text x="98" y="461" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Timeline Story tree, edge-anchored Notch &amp; unified Projects</text>
+  <line x1="502" y1="424" x2="880" y2="424" stroke="#21262D" stroke-width="1"/>
+  <text x="502" y="443" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Meeting notes workspace &amp; Loops</text>
+  <text x="502" y="461" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Side-by-side summary, custom instructions &amp; quiet Loops</text>
 
-  <!-- ── FROM v1 TO v2 (UNBOXED EDITORIAL COMPARISON) ───────────── -->
-  <circle cx="56" cy="690" r="6.5" fill="#EEF1F4" stroke="#0D1117" stroke-width="2"/>
-  <text x="98" y="697" fill="#EEF1F4" font-family="Georgia, 'New York', 'Newsreader', 'Times New Roman', serif" font-size="21" font-weight="500" letter-spacing="-0.3">From v1 to v2</text>
-  <text x="242" y="696" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">The ground-up rebuild</text>
-  <text x="880" y="696" text-anchor="end" fill="#7CE5DA" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">Jul – Oct 2026 · 1,600 commits</text>
+  <circle cx="56" cy="498" r="3" fill="#4FD1C4" stroke="#0D1117" stroke-width="2"/>
+  <text x="98" y="502" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v2.0.14</text>
+  <text x="206" y="502" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Invite friends for a free month, unified Contact sheet &amp; speed pass</text>
+  <text x="880" y="502" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Dec 8</text>
 
-  <line x1="98" y1="716" x2="472" y2="716" stroke="#5D6673" stroke-width="1.5"/>
-  <text x="98" y="735" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.5">v1 · SPEECH &amp; MEETINGS</text>
-  <text x="98" y="754" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Fast offline Mac dictation and bot-free meeting</text>
-  <text x="98" y="772" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">transcripts with local voiceprint speaker ID.</text>
+  <circle cx="56" cy="526" r="3" fill="#4FD1C4" stroke="#0D1117" stroke-width="2"/>
+  <text x="98" y="530" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v2.0.12–13</text>
+  <text x="206" y="530" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Meeting notes workspace, Recall Story &amp; Log, any-edge Notch &amp; Projects</text>
+  <text x="880" y="530" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Dec 2–7</text>
 
-  <line x1="502" y1="716" x2="880" y2="716" stroke="#4FD1C4" stroke-width="1.5"/>
-  <text x="502" y="735" fill="#7CE5DA" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">v2 · PERSONAL MAC ASSISTANT</text>
-  <text x="502" y="754" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Encrypted Recall memory, native Chat across 11 apps,</text>
-  <text x="502" y="772" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Projects, Loops, Ghost mode &amp; Floating Island.</text>
+  <circle cx="56" cy="554" r="3" fill="#4FD1C4" stroke="#0D1117" stroke-width="2"/>
+  <text x="98" y="558" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v2.0.9–11</text>
+  <text x="206" y="558" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Notion &amp; coding agents, Loops, Ghost mode &amp; 50–100 ms M4 benchmark</text>
+  <text x="880" y="558" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Nov 20–29</text>
 
-  <!-- ── v1.0 – v1.5.4 (PAST SOLID DOT + DATED SUB-ROWS) ────────── -->
-  <circle cx="56" cy="828" r="5.5" fill="#5D6673" stroke="#0D1117" stroke-width="2"/>
-  <text x="98" y="835" fill="#EEF1F4" font-family="Georgia, 'New York', 'Newsreader', 'Times New Roman', serif" font-size="20" font-weight="500" letter-spacing="-0.3">v1.0 – v1.5.4</text>
-  <text x="228" y="834" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Shipped as Chirp</text>
-  <text x="880" y="834" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Mar – Jul 2026 · 22 releases</text>
-  <circle cx="56" cy="864" r="3" fill="#5D6673" stroke="#0D1117" stroke-width="2"/>
-  <text x="98" y="868" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v1.5.0–4</text>
-  <text x="206" y="868" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Redesigned notch UI, auto-stop meetings &amp; browser call detection</text>
-  <text x="880" y="868" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Jun 20 – Jul 13</text>
-  <circle cx="56" cy="892" r="3" fill="#5D6673" stroke="#0D1117" stroke-width="2"/>
-  <text x="98" y="896" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v1.4.0–9</text>
-  <text x="206" y="896" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Cross-call voice learning, Speaker Library, history search &amp; auto-record</text>
-  <text x="880" y="896" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Apr 20 – Jun 12</text>
-  <circle cx="56" cy="920" r="3" fill="#5D6673" stroke="#0D1117" stroke-width="2"/>
-  <text x="98" y="924" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v1.0–1.3</text>
-  <text x="206" y="924" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">On-device Apple Silicon dictation, Meeting Mode &amp; 3+ speaker diarization</text>
-  <text x="880" y="924" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Mar 17 – Apr 7</text>
+  <circle cx="56" cy="582" r="3" fill="#4FD1C4" stroke="#0D1117" stroke-width="2"/>
+  <text x="98" y="586" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v2.0.2–8</text>
+  <text x="206" y="586" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Floating Island, cited Chat draft cards, People profiles &amp; browser calls</text>
+  <text x="880" y="586" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Nov 3–14</text>
 
-  <!-- ── ORIGIN CAP ─────────────────────────────────────────────── -->
-  <circle cx="56" cy="978" r="3.8" fill="#5D6673" stroke="#0D1117" stroke-width="1.5"/>
-  <text x="98" y="982" fill="#8B949E" font-family="Georgia, 'New York', 'Newsreader', 'Times New Roman', serif" font-style="italic" font-size="13.5">Started October 25, 2025 — first R&amp;D commits building the local Apple Silicon speech engine</text>
+  <!-- FROM v1 TO v2 -->
+  <circle cx="56" cy="650" r="6.5" fill="#EEF1F4" stroke="#0D1117" stroke-width="2"/>
+  <text x="98" y="657" fill="#EEF1F4" font-family="Georgia, 'New York', 'Newsreader', 'Times New Roman', serif" font-size="21" font-weight="500" letter-spacing="-0.3">From v1 to v2</text>
+  <text x="242" y="656" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">The ground-up rebuild</text>
+  <text x="880" y="656" text-anchor="end" fill="#7CE5DA" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">Jul – Oct 2026 · 1,600 commits</text>
+
+  <line x1="98" y1="676" x2="472" y2="676" stroke="#5D6673" stroke-width="1.5"/>
+  <text x="98" y="695" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.5">v1 · SPEECH &amp; MEETINGS</text>
+  <text x="98" y="714" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Fast offline Mac dictation and bot-free meeting</text>
+  <text x="98" y="732" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">transcripts with local voiceprint speaker ID.</text>
+
+  <line x1="502" y1="676" x2="880" y2="676" stroke="#4FD1C4" stroke-width="1.5"/>
+  <text x="502" y="695" fill="#7CE5DA" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">v2 · PERSONAL MAC ASSISTANT</text>
+  <text x="502" y="714" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Encrypted Recall memory, native Chat across 11 apps,</text>
+  <text x="502" y="732" fill="#EEF1F4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Projects, Loops, Ghost mode &amp; Floating Island.</text>
+
+  <!-- v1.0 – v1.5.4 -->
+  <circle cx="56" cy="788" r="5.5" fill="#5D6673" stroke="#0D1117" stroke-width="2"/>
+  <text x="98" y="795" fill="#EEF1F4" font-family="Georgia, 'New York', 'Newsreader', 'Times New Roman', serif" font-size="20" font-weight="500" letter-spacing="-0.3">v1.0 – v1.5.4</text>
+  <text x="228" y="794" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Shipped as Chirp</text>
+  <text x="880" y="794" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Mar – Jul 2026 · 22 releases</text>
+
+  <circle cx="56" cy="824" r="3" fill="#5D6673" stroke="#0D1117" stroke-width="2"/>
+  <text x="98" y="828" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v1.5.0–4</text>
+  <text x="206" y="828" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Redesigned notch UI, auto-stop meetings &amp; browser call detection</text>
+  <text x="880" y="828" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Jun 19 – Jul 13</text>
+
+  <circle cx="56" cy="852" r="3" fill="#5D6673" stroke="#0D1117" stroke-width="2"/>
+  <text x="98" y="856" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v1.4.0–9</text>
+  <text x="206" y="856" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Cross-call voice learning, Speaker Library, history search &amp; auto-record</text>
+  <text x="880" y="856" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Apr 19 – Jun 12</text>
+
+  <circle cx="56" cy="880" r="3" fill="#5D6673" stroke="#0D1117" stroke-width="2"/>
+  <text x="98" y="884" fill="#EEF1F4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">v1.0–1.3</text>
+  <text x="206" y="884" fill="#C0C7D0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">On-device Apple Silicon dictation, Meeting Mode &amp; 3+ speaker diarization</text>
+  <text x="880" y="884" text-anchor="end" fill="#8B949E" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Mar 16 – Apr 7</text>
+
+  <!-- ORIGIN CAP -->
+  <circle cx="56" cy="938" r="3.8" fill="#5D6673" stroke="#0D1117" stroke-width="1.5"/>
+  <text x="98" y="942" fill="#8B949E" font-family="Georgia, 'New York', 'Newsreader', 'Times New Roman', serif" font-style="italic" font-size="13.5">Started October 25, 2025 — first R&amp;D commits building the local Apple Silicon speech engine</text>
 </svg>

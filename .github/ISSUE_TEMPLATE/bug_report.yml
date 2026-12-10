@@ -5,15 +5,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting an issue. The quickest way is right inside Enzo: choose **Help › Send Feedback…**
-        in the menu bar. It files the issue here with your version and Mac details,
+        Thanks for reporting an issue. The quickest way is right inside Enzo: choose **Help › Contact…**
+        in the menu bar. It lets you paste screenshots, attaches your version and Mac details,
         sends sanitized diagnostics to us privately, and can credit you by first name.
   - type: input
     id: version
     attributes:
       label: Enzo version
       description: In the menu bar, choose Enzo › About Enzo.
-      placeholder: "e.g. 2.0.11"
+      placeholder: "e.g. 2.0.14"
     validations:
       required: true
   - type: input
