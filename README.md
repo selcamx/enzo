@@ -203,11 +203,11 @@ Or **[download the signed DMG](https://tryenzo.ai/download?from=github_readme)**
 | **Price** | **$0** | **$10/mo** *($100/yr)* | **$20/mo** *($200/yr)* |
 | **Offline dictation** | Unlimited | Unlimited | Unlimited |
 | **Bot-free meetings** | 30 min / week | 240 min / week | Unlimited |
-| **Memory & Chat history** | Last 7 days *(older saved locally)* | Full history | Full history |
+| **Memory & Chat history** | 7 days *(older saved locally)* | Full history | Full history |
 | **Weekly AI** | Included | 5× Free’s AI | 20× Free’s AI |
-| **Chat effort** | Low | Low, Medium & High | Low, Medium & High |
+| **Chat effort** | Low | Low · Med · High | Low · Med · High |
 | **Scheduled Loops** | — | ✓ | ✓ *(+ High-effort)* |
-| **11 apps, speaker ID & Ghost mode** | ✓ | ✓ | ✓ |
+| **11 apps & Ghost mode** | ✓ | ✓ | ✓ |
 
 No credit card to start · **14-day one-click refund** in the app · Cancel anytime · [Compare plans →](https://tryenzo.ai/pricing)
 
