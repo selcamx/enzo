@@ -7,6 +7,30 @@ All notable changes to **Enzo for Mac** (`v2.0.0` and later). Every release is s
 
 ---
 
+## [v2.0.15](https://github.com/selcamx/enzo/releases/tag/v2.0.15) — 2026-12-10
+
+### New
+
+- **Intel Mac support.** Enzo now runs natively on both Apple Silicon and Intel Macs on macOS 15 or later.
+- **Unlimited solo dictation on every plan.** Free now includes unlimited local dictation, 30 weekly meeting minutes, and 7-day Memory and Chat history.
+- **New Enzo icon and painted scenes.** A fresh app icon and warm painted illustrations appear across sign-in, setup, and empty pages.
+- **Recall is now Memory.** Your local screen and work timeline is now called Memory across the sidebar, search, and Settings.
+
+### Improved
+
+- **Faster live chat, search, and audio.** Live responses stream smoother, Memory and Speak search stay snappier, and recording meters use less CPU.
+- **Redesigned Loops, Memory Story, and Usage.** Refreshed Loops with an editorial reader and composer, polished Memory Story cards and Log ribbon with ⌘F filtering, and added a split sidebar Usage card.
+- **Memory 7-day history and calendar cues.** Older Memory days stay encrypted on your Mac on Free and unlock immediately if you upgrade to Plus or Pro.
+- **Cleaner collapsed sidebar and popups.** Refined the collapsed update tile, popup window layering, and blocked background tooltips behind open dialogs.
+
+### Fixed
+
+- **Opening Memory citations from Chat.** Fixed jumping from a Chat citation to Memory while in Log view closing the selected moment.
+- **Repeated plan welcome popups.** Fixed the plan welcome card reappearing unexpectedly after switching plans.
+- **Secure database deletion.** Restored full secure deletion across read-only database pool connections.
+
+---
+
 ## [v2.0.14](https://github.com/selcamx/enzo/releases/tag/v2.0.14) — 2026-12-08
 
 ### New
