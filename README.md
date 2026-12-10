@@ -115,19 +115,19 @@ Captures microphone and macOS system audio locally for **Zoom, Google Meet, Micr
 
 <br>
 
-### 3. Recall: encrypted work memory with zero screenshots
+### 3. Memory: encrypted work memory with zero screenshots
 
 Opt-in local timeline of active window text encrypted on your Mac — never screenshots or video. Follow your day through chronological **Story** and **Log** views synced with an interactive timeline bar. Passwords, API keys, tokens, card numbers, and private windows are redacted or skipped automatically, and local `⌘K` search works offline on every plan.
 
 <p align="center">
-  <img src=".github/readme/recall.webp" width="640" alt="Recall Story and Log view for a day with interactive timeline bar, chronological stretches, and offline search">
+  <img src=".github/readme/memory.webp" width="640" alt="Memory Story and Log view for a day with interactive timeline bar, chronological stretches, and offline search">
 </p>
 
 <br>
 
 ### 4. Chat & Projects across 11 connected apps
 
-Press **Right `⌘`** over any app to ask across your meetings, Recall, attached files (PDF, Office, images), and **Apple Mail, Calendar, Messages, Notes, Reminders, Contacts, Folders, Notion, and local Claude Code, Codex & Gemini CLI sessions**. Organize chats, recordings, and pinned files into **Projects**, set global custom instructions, use `/` commands and `@` mentions — every answer cites its sources, replies open as editable Mail drafts, and nothing is sent or changed without your click.
+Press **Right `⌘`** over any app to ask across your meetings, Memory, attached files (PDF, Office, images), and **Apple Mail, Calendar, Messages, Notes, Reminders, Contacts, Folders, Notion, and local Claude Code, Codex & Gemini CLI sessions**. Organize chats, recordings, and pinned files into **Projects**, set global custom instructions, use `/` commands and `@` mentions — every answer cites its sources, replies open as editable Mail drafts, and nothing is sent or changed without your click.
 
 <p align="center">
   <img src=".github/readme/chat.webp" width="640" alt="Chat answering “When does Juno need the quote?” from Apple Mail and a meeting transcript across connected Mac apps">
@@ -152,7 +152,7 @@ Turn recurring questions into **Loops** — describe a schedule in plain English
 
 ## Architecture & Privacy
 
-Audio, transcripts, voiceprints, chats, and Recall stay encrypted in `~/Library/Application Support/Enzo` on your Mac (`0 B` of speech audio uploaded, never synced to our servers). Cloud AI (Anthropic Claude, US inference only, zero content storage, no training) is only called when Chat answers a question, writes meeting notes, or runs optional Loops and summaries you leave on.
+Audio, transcripts, voiceprints, chats, and Memory stay encrypted in `~/Library/Application Support/Enzo` on your Mac (`0 B` of speech audio uploaded, never synced to our servers). Cloud AI (Anthropic Claude, US inference only, zero content storage, no training) is only called when Chat answers a question, writes meeting notes, or runs optional Loops and summaries you leave on.
 
 <p align="center">
   <img src=".github/readme/privacy-night.webp" width="100%" alt="Enzo resting on a cabin porch under a starry night — your voice and memory stay encrypted on your Mac">
@@ -161,12 +161,12 @@ Audio, transcripts, voiceprints, chats, and Recall stay encrypted in `~/Library/
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/readme/architecture-dark.svg">
-    <img src=".github/readme/architecture-light.svg" width="100%" alt="Enzo architecture diagram showing on-device Apple Silicon speech, Recall, and 11 connected apps separated from optional US-only Anthropic Claude reasoning">
+    <img src=".github/readme/architecture-light.svg" width="100%" alt="Enzo architecture diagram showing on-device Apple Silicon speech, Memory, and 11 connected apps separated from optional US-only Anthropic Claude reasoning">
   </picture>
 </p>
 
 > [!NOTE]
-> Turn off **Meetings** and **Your day in Recall** in **Settings › Privacy**, pause connected apps, and pause Loops for zero background AI traffic. [Read the full privacy boundary →](https://tryenzo.ai/privacy)
+> Turn off **Meetings** and **Your day in Memory** in **Settings › Privacy**, pause connected apps, and pause Loops for zero background AI traffic. [Read the full privacy boundary →](https://tryenzo.ai/privacy)
 
 <br>
 
@@ -182,7 +182,7 @@ Audio, transcripts, voiceprints, chats, and Recall stay encrypted in `~/Library/
 | **On-device audio (offline)** | ✓ | ✓ | ✓ *(local modes)* | — | — | Partial |
 | **Bot-free meeting capture** | ✓ | — | ✓ | ✓ | ✓ | — |
 | **Cross-call voice recognition** | ✓ *(local)* | — | Single-call | Invite-based | Call app names | — |
-| **Recall memory + 11-app Chat** | ✓ | — | — | — | Meetings only | — |
+| **Local Memory + 11-app Chat** | ✓ | — | — | — | Meetings only | — |
 | **Paid starting price** | **$10/mo** *($8.33/mo yr)* | $25 one-time | $8.49/mo | From $12/mo | $14/mo | Free |
 
 [See the full 15-app Mac comparison matrix →](https://tryenzo.ai/compare) &nbsp;·&nbsp; [Raw M4 benchmark data →](https://tryenzo.ai/benchmark)
@@ -230,7 +230,7 @@ spctl --assess --type execute -vv /Applications/Enzo.app
 
 - **Requirements:** Apple Silicon Mac (M1 or newer) · macOS 15 Sequoia or later · `64 MB` native Swift app + `~1.1 GB` local models *(dictation ready after first `518 MB`)*
 - **Languages:** 25 European languages auto-detected offline; post-meeting notes match the meeting’s language; app UI in English
-- **Key shortcuts:** `Right ⌥` record · `Right ⌘` Chat · `⌘K` offline search · `⌘1`–`⌘4` Speak, Recall, Loops, Apps ([full reference →](https://tryenzo.ai/docs/shortcuts))
+- **Key shortcuts:** `Right ⌥` record · `Right ⌘` Chat · `⌘K` offline search · `⌘1`–`⌘4` Speak, Memory, Loops, Apps ([full reference →](https://tryenzo.ai/docs/shortcuts))
 
 <br>
 
@@ -238,7 +238,7 @@ spctl --assess --type execute -vv /Applications/Enzo.app
 
 ## Pricing
 
-**Free to start, no credit card required.** Free includes **unlimited local dictation**, **30 meeting minutes every week**, **7-day Recall & Chat memory** *(older days stay saved encrypted on your Mac)*, local speaker recognition, weekly AI, and all 11 connected apps. Upgrade in-app to **Plus** ($10/mo or $100/yr) for 240 meeting minutes/week, full Recall & Chat history, 5× Free’s AI, Low/Medium/High effort, and scheduled Loops — or **Pro** ($20/mo or $200/yr) for unlimited meetings, 20× Free’s AI, and High-effort Loops. Backed by a **14-day one-click refund** in the app, and you can share an invite link from **Help** to give a friend a month of Plus and earn a month free. [Compare plans on tryenzo.ai/pricing →](https://tryenzo.ai/pricing)
+**Free to start, no credit card required.** Free includes **unlimited local dictation**, **30 meeting minutes every week**, **7-day Memory & Chat history** *(older days stay saved encrypted on your Mac)*, local speaker recognition, weekly AI, and all 11 connected apps. Upgrade in-app to **Plus** ($10/mo or $100/yr) for 240 meeting minutes/week, full Memory & Chat history, 5× Free’s AI, Low/Medium/High effort, and scheduled Loops — or **Pro** ($20/mo or $200/yr) for unlimited meetings, 20× Free’s AI, and High-effort Loops. Backed by a **14-day one-click refund** in the app, and you can share an invite link from **Help** to give a friend a month of Plus and earn a month free. [Compare plans on tryenzo.ai/pricing →](https://tryenzo.ai/pricing)
 
 <br>
 

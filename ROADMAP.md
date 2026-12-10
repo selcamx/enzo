@@ -14,7 +14,7 @@
 | :-- | :-- | :-- |
 | **Opt-in meeting & transcript sharing** | Stay 100% local by default; when you click Share on a specific meeting, generate a clean, revocable link to its notes, action items, or transcript. | [#15](https://github.com/selcamx/enzo/issues/15) |
 | **Direct Google Calendar & Gmail** | Connect Gmail & Google Calendar directly in Apps (beyond Apple Mail/Calendar sync) for search, editable Gmail reply drafts, and event proposals. | [#10](https://github.com/selcamx/enzo/issues/10) |
-| **Slack connector** | Search Slack channels and DMs alongside your meetings, Recall, and Mail, with reply drafts confirmed before sending. | [#11](https://github.com/selcamx/enzo/issues/11) |
+| **Slack connector** | Search Slack channels and DMs alongside your meetings, Memory, and Mail, with reply drafts confirmed before sending. | [#11](https://github.com/selcamx/enzo/issues/11) |
 | **Microsoft 365 connector** | Connect work and school Outlook Mail, Outlook Calendar, and Microsoft Teams chats with confirmation-gated drafts and event updates. | [#12](https://github.com/selcamx/enzo/issues/12) |
 | **Enzo for iOS** | Bring fast dictation, in-person meeting recording, and your assistant to iPhone alongside your Mac *(first platform expansion)*. | [#16](https://github.com/selcamx/enzo/issues/16) |
 | **Enzo for Windows** | Bring Enzo’s fast local dictation, bot-free meeting notes, and assistant workflows to Windows PCs *(after iOS)*. | [#17](https://github.com/selcamx/enzo/issues/17) |
@@ -32,7 +32,7 @@
 - **Refined themes, flush title bar & speed pass** — Deeper contrast across all six themes, anchored toolbar controls, crisp Speak cards, unified notification cards, and instant tab switching and scrolling.
 
 ### Dec 7, 2026 — [`v2.0.13`](https://github.com/selcamx/enzo/releases/tag/v2.0.13)
-- **Story & Log in Recall** — Follow your day along a chronological Story tree synced with an interactive timeline bar, or browse a clean app Log.
+- **Story & Log in Memory** — Follow your day along a chronological Story tree synced with an interactive timeline bar, or browse a clean app Log.
 - **Notch on any screen edge** — Anchor the Notch flush to the top, bottom, left, or right edge of your screen alongside the Floating Island.
 - **Recordings unified into Projects** — Organize recordings and chats together inside borderless Project workspaces, with redesigned Notch/Island Live · Notes · Chat panels and smart clipboard fallback.
 
@@ -58,7 +58,7 @@
 - **Floating Island & cited Chat** — Movable floating island, clickable source citations, People voice profiles, drag-and-drop file attachments, and Safari/Firefox call capture.
 
 ### Nov 1 – 2, 2026 — [`v2.0.0`](https://github.com/selcamx/enzo/releases/tag/v2.0.0) · [`v2.0.1`](https://github.com/selcamx/enzo/releases/tag/v2.0.1)
-- **Enzo 2.0 launch** — Ground-up native SwiftUI workspace on Apple Silicon uniting offline dictation across 25 European languages, bot-free meetings with local speaker ID, opt-in encrypted zero-screenshot **Recall**, and **Chat** across connected Mac apps.
+- **Enzo 2.0 launch** — Ground-up native SwiftUI workspace on Apple Silicon uniting offline dictation across 25 European languages, bot-free meetings with local speaker ID, opt-in encrypted zero-screenshot **Memory** *(originally launched as Recall)*, and **Chat** across connected Mac apps.
 
 ---
 
@@ -66,7 +66,7 @@
 
 Over half of Enzo’s entire commit history (`1,600` commits across 3.5 months — peaking at `1,047` commits in October 2026) went into transforming a fast dictation and meeting recorder (`v1`) into a complete local-first personal Mac assistant (`v2`):
 
-- **Encrypted Recall memory** — Zero-screenshot local screen text indexing with automatic redaction of secrets, passwords, API keys, and private browser windows.
+- **Encrypted local Memory** — Zero-screenshot local screen text indexing with automatic redaction of secrets, passwords, API keys, and private browser windows.
 - **Native Swift Chat & 11 app connectors** — Built-in tool loop inside the Mac app reading your meetings, Recall, files, and connected Mac apps with clickable citations and confirmation-gated drafts.
 - **Loops & Floating Island** — Scheduled plain-English recurring checks plus a movable floating island for external monitors and non-notch Macs.
 
