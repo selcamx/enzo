@@ -4,7 +4,7 @@
   <a href="https://tryenzo.ai/?utm_source=github&utm_campaign=readme">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/readme/enzo-lockup-light.svg">
-      <img src=".github/readme/enzo-lockup-dark.svg" height="46" alt="Enzo Mac App">
+      <img src=".github/readme/enzo-lockup-dark.svg" height="46" alt="Enzo">
     </picture>
   </a>
 </p>
@@ -12,21 +12,12 @@
 <h2 align="center">The fastest way to type with your voice.</h2>
 
 <p align="center">
-  <strong>Enzo</strong> (the <a href="https://tryenzo.ai">Enzo Mac app</a> / Enzo AI) is a native macOS dictation app and private AI assistant in your Mac’s notch or floating island.<br>
-  Dictate free and unlimited in 50–100 ms with #1 accuracy across 8 Mac apps, get bot-free meeting notes with every speaker named,<br>
-  and ask anything across your Mac — with 100% on-device speech and private local storage.
+  Native macOS dictation, bot-free meeting notes, and a private AI assistant in your Mac’s notch.<br>
+  50–100 ms offline speech, named speakers, encrypted local Memory, and Chat across your apps.
 </p>
 
 <p align="center">
-  <a href="https://github.com/selcamx/enzo/releases/latest">
-    <img src="https://img.shields.io/github/v/release/selcamx/enzo?label=release&style=flat-square&color=18181b" alt="Latest release">
-  </a>
-  <img src="https://img.shields.io/badge/macOS-15%2B%20Apple%20Silicon-18181b?style=flat-square&logo=apple&logoColor=white" alt="macOS 15+ Apple Silicon">
-  <img src="https://img.shields.io/badge/built%20with-SwiftUI%20(Native)-ea580c?style=flat-square&logo=swift&logoColor=white" alt="Native SwiftUI">
-  <a href="https://tryenzo.ai/benchmark">
-    <img src="https://img.shields.io/badge/benchmark-50--100%20ms%20%C2%B7%201.13%25%20WER-0d6a73?style=flat-square" alt="50-100 ms · 1.13% WER">
-  </a>
-  <img src="https://img.shields.io/badge/dictation-unlimited%20%26%20offline-166534?style=flat-square" alt="Unlimited Offline Dictation">
+  <a href="https://github.com/selcamx/enzo/releases/latest"><img src="https://img.shields.io/github/v/release/selcamx/enzo?label=release&style=flat-square&color=18181b" alt="Latest release"></a>&nbsp;<img src="https://img.shields.io/badge/macOS-15%2B%20Apple%20Silicon-18181b?style=flat-square&logo=apple&logoColor=white" alt="macOS 15+ Apple Silicon">&nbsp;<a href="https://tryenzo.ai/benchmark"><img src="https://img.shields.io/badge/benchmark-50--100%20ms%20%C2%B7%201.13%25%20WER-0d6a73?style=flat-square" alt="50-100 ms · 1.13% WER"></a>&nbsp;<img src="https://img.shields.io/badge/dictation-unlimited%20%26%20offline-166534?style=flat-square" alt="Unlimited Offline Dictation">
 </p>
 
 <p align="center">
@@ -39,40 +30,24 @@
 </p>
 
 <p align="center">
-  <sub>Unlimited free dictation · No card needed &nbsp;·&nbsp; Signed &amp; notarized DMG &nbsp;·&nbsp; Automatic updates &nbsp;·&nbsp; <a href="https://github.com/selcamx/enzo/releases/latest">Release notes</a></sub>
-</p>
-
-<p align="center">
-  <a href="#features">Features</a> &nbsp;·&nbsp;
-  <a href="#architecture--privacy">Architecture</a> &nbsp;·&nbsp;
-  <a href="#how-enzo-compares">Compare</a> &nbsp;·&nbsp;
-  <a href="#roadmap">Roadmap</a> &nbsp;·&nbsp;
-  <a href="#install--requirements">Install</a> &nbsp;·&nbsp;
-  <a href="#pricing">Pricing</a> &nbsp;·&nbsp;
-  <a href="#support--community">Support</a>
+  <sub>Free forever &nbsp;·&nbsp; No credit card &nbsp;·&nbsp; Signed &amp; notarized DMG</sub>
 </p>
 
 <p align="center">
   <a href="https://tryenzo.ai/?utm_source=github&utm_campaign=readme">Website</a> &nbsp;·&nbsp;
   <a href="https://tryenzo.ai/benchmark">Benchmarks</a> &nbsp;·&nbsp;
   <a href="https://tryenzo.ai/docs">Docs</a> &nbsp;·&nbsp;
-  <a href="https://tryenzo.ai/guides">Guides</a> &nbsp;·&nbsp;
-  <a href="https://tryenzo.ai/integrations">Integrations</a> &nbsp;·&nbsp;
   <a href="https://tryenzo.ai/roadmap">Roadmap</a> &nbsp;·&nbsp;
   <a href="https://tryenzo.ai/pricing">Pricing</a> &nbsp;·&nbsp;
   <a href="https://tryenzo.ai/privacy">Privacy</a> &nbsp;·&nbsp;
-  <a href="https://github.com/selcamx/enzo/discussions">Discussions</a> &nbsp;·&nbsp;
-  <a href="https://x.com/selcamx">X</a>
+  <a href="https://github.com/selcamx/enzo/discussions">Discussions</a>
 </p>
 
 <br>
 
 <p align="center">
   <a href="https://tryenzo.ai/?utm_source=github&utm_campaign=readme">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.webp">
-      <img src=".github/readme/hero-light.webp" width="100%" alt="Enzo’s companion floating over a calm lakeside dock">
-    </picture>
+    <img src=".github/readme/hero.webp" width="100%" alt="Enzo companion floating along a sunlit pine forest trail">
   </a>
 </p>
 
@@ -87,7 +62,7 @@
   </a>
 </p>
 
-<p align="center"><sub>Verified across 149 unattended Apple M4 runs (Nov 2026) &nbsp;·&nbsp; <a href="https://tryenzo.ai/benchmark">Explore all 149 runs &amp; methodology →</a></sub></p>
+<p align="center"><sub>149 unattended Apple M4 runs &nbsp;·&nbsp; <a href="https://tryenzo.ai/benchmark">Methodology &amp; raw results →</a></sub></p>
 
 <br>
 
@@ -95,9 +70,9 @@
 
 ## Features
 
-### 1. Talk instead of typing (`50–100 ms`, offline, unlimited on Free)
+### 1. Instant offline dictation
 
-Press **Right `⌥`**, speak, and press again — clean, punctuated text lands at your cursor in **any Mac app** in 50–100 ms, whether you talk for 5 seconds or 5 minutes (with smart clipboard fallback if you dictate outside a text box). Runs 100% offline across **25 European languages** with **Personal vocabulary** for custom names and terms — unlimited on every plan, including Free.
+Press **Right `⌥`** to speak into any Mac app — clean, punctuated text lands at your cursor in **50–100 ms**. Runs 100% on-device across 25 languages with custom vocabulary, unlimited on every plan including Free.
 
 <p align="center">
   <img src=".github/readme/dictation.webp" width="640" alt="A dictated reply in Mail, landed at the cursor in 84 ms with Enzo in the notch and menu bar">
@@ -105,9 +80,9 @@ Press **Right `⌥`**, speak, and press again — clean, punctuated text lands a
 
 <br>
 
-### 2. Meeting notes without a bot in your call
+### 2. Bot-free meeting notes
 
-Captures microphone and macOS system audio locally for **Zoom, Google Meet, Microsoft Teams, FaceTime, Slack Huddles, and in-person rooms** — no bot joins your call. Separates speakers on-device, learns voices in **People**, anchors the **Notch to any screen edge** or switches to a movable **Floating Island**, includes a **live scratchpad**, mid-call **Chat**, and a side-by-side **Meeting notes workspace**, hides automatically with **Ghost mode** during screen shares, and writes notes in the meeting’s language.
+Captures mic and system audio locally for Zoom, Meet, Teams, FaceTime, Slack, and in-person rooms — no bot joins your call. Names speakers on-device, hides automatically during screen shares with **Ghost mode**, and writes notes in the meeting’s language.
 
 <p align="center">
   <img src=".github/readme/meetings.webp" width="640" alt="Enzo’s notch open on a live call transcript with Juno, Maya, You, and Kai named, Ghost mode active, and Live, Notes, and Chat tabs">
@@ -115,9 +90,9 @@ Captures microphone and macOS system audio locally for **Zoom, Google Meet, Micr
 
 <br>
 
-### 3. Memory: encrypted work memory with zero screenshots
+### 3. Local Memory, zero screenshots
 
-Opt-in local timeline of active window text encrypted on your Mac — never screenshots or video. Follow your day through chronological **Story** and **Log** views synced with an interactive timeline bar. Passwords, API keys, tokens, card numbers, and private windows are redacted or skipped automatically, and local `⌘K` search works offline on every plan.
+An opt-in encrypted timeline of active window text on your Mac — never screenshots or video. Browse your day in **Story** and **Log** views or search offline with `⌘K`, with secrets and private windows skipped automatically.
 
 <p align="center">
   <img src=".github/readme/memory.webp" width="640" alt="Memory Story and Log view for a day with interactive timeline bar, chronological stretches, and offline search">
@@ -125,9 +100,9 @@ Opt-in local timeline of active window text encrypted on your Mac — never scre
 
 <br>
 
-### 4. Chat & Projects across 11 connected apps
+### 4. Chat across 11 Mac apps
 
-Press **Right `⌘`** over any app to ask across your meetings, Memory, attached files (PDF, Office, images), and **Apple Mail, Calendar, Messages, Notes, Reminders, Contacts, Folders, Notion, and local Claude Code, Codex & Gemini CLI sessions**. Organize chats, recordings, and pinned files into **Projects**, set global custom instructions, use `/` commands and `@` mentions — every answer cites its sources, replies open as editable Mail drafts, and nothing is sent or changed without your click.
+Press **Right `⌘`** to ask across meetings, Memory, files, **Apple Mail, Calendar, Messages, Notes, Reminders, Contacts, Folders, Notion, and Claude Code / Codex / Gemini CLI**. Every answer cites its sources, and nothing is sent or changed without your click.
 
 <p align="center">
   <img src=".github/readme/chat.webp" width="640" alt="Chat answering “When does Juno need the quote?” from Apple Mail and a meeting transcript across connected Mac apps">
@@ -135,9 +110,9 @@ Press **Right `⌘`** over any app to ask across your meetings, Memory, attached
 
 <br>
 
-### 5. Loops with the answer already waiting
+### 5. Scheduled Loops
 
-Turn recurring questions into **Loops** — describe a schedule in plain English (*Every weekday*, *Through the day*, or *After matching meetings*) with **Only answer when there’s news** so Enzo stays quiet unless something needs your attention.
+Schedule recurring briefs in plain English (*Every weekday*, *Through the day*, or *After matching meetings*). Turn on **Only answer when there’s news** so Enzo stays quiet when nothing needs attention.
 
 <p align="center">
   <picture>
@@ -152,7 +127,7 @@ Turn recurring questions into **Loops** — describe a schedule in plain English
 
 ## Architecture & Privacy
 
-Audio, transcripts, voiceprints, chats, and Memory stay encrypted in `~/Library/Application Support/Enzo` on your Mac (`0 B` of speech audio uploaded, never synced to our servers). Cloud AI (Anthropic Claude, US inference only, zero content storage, no training) is only called when Chat answers a question, writes meeting notes, or runs optional Loops and summaries you leave on.
+Recordings, transcripts, voiceprints, chats, and Memory stay encrypted locally in `~/Library/Application Support/Enzo` — nothing is synced or backed up to our servers. Cloud AI runs only for Chat, meeting notes, and optional summaries via Claude (Anthropic) in the US; we store none of the content, and Anthropic never trains on it. [Read the privacy boundary →](https://tryenzo.ai/privacy)
 
 <p align="center">
   <img src=".github/readme/privacy-night.webp" width="100%" alt="Enzo resting on a cabin porch under a starry night — your voice and memory stay encrypted on your Mac">
@@ -164,9 +139,6 @@ Audio, transcripts, voiceprints, chats, and Memory stay encrypted in `~/Library/
     <img src=".github/readme/architecture-light.svg" width="100%" alt="Enzo architecture diagram showing on-device Apple Silicon speech, Memory, and 11 connected apps separated from optional US-only Anthropic Claude reasoning">
   </picture>
 </p>
-
-> [!NOTE]
-> Turn off **Meetings** and **Your day in Memory** in **Settings › Privacy**, pause connected apps, and pause Loops for zero background AI traffic. [Read the full privacy boundary →](https://tryenzo.ai/privacy)
 
 <br>
 
@@ -185,7 +157,7 @@ Audio, transcripts, voiceprints, chats, and Memory stay encrypted in `~/Library/
 | **Local Memory + 11-app Chat** | ✓ | — | — | — | Meetings only | — |
 | **Paid starting price** | **$10/mo** *($8.33/mo yr)* | $25 one-time | $8.49/mo | From $12/mo | $14/mo | Free |
 
-[See the full 15-app Mac comparison matrix →](https://tryenzo.ai/compare) &nbsp;·&nbsp; [Raw M4 benchmark data →](https://tryenzo.ai/benchmark)
+[Full 15-app comparison →](https://tryenzo.ai/compare) &nbsp;·&nbsp; [Apple M4 benchmark data →](https://tryenzo.ai/benchmark)
 
 <br>
 
@@ -202,8 +174,7 @@ Audio, transcripts, voiceprints, chats, and Memory stay encrypted in `~/Library/
   </a>
 </p>
 
-**Navigate:** [Interactive web roadmap (`tryenzo.ai/roadmap`)](https://tryenzo.ai/roadmap) &nbsp;·&nbsp; [Full timeline (`ROADMAP.md`)](ROADMAP.md) &nbsp;·&nbsp; [All releases (`CHANGELOG.md`)](CHANGELOG.md)  
-**Vote with 👍:** [Meeting sharing (#15)](https://github.com/selcamx/enzo/issues/15) · [Google (#10)](https://github.com/selcamx/enzo/issues/10) · [Slack (#11)](https://github.com/selcamx/enzo/issues/11) · [Microsoft 365 (#12)](https://github.com/selcamx/enzo/issues/12) · [iOS (#16)](https://github.com/selcamx/enzo/issues/16) · [Windows (#17)](https://github.com/selcamx/enzo/issues/17) · [Android (#18)](https://github.com/selcamx/enzo/issues/18) · [Templates (#13)](https://github.com/selcamx/enzo/issues/13) · [Languages (#14)](https://github.com/selcamx/enzo/issues/14)
+[Web roadmap →](https://tryenzo.ai/roadmap) &nbsp;·&nbsp; [ROADMAP.md](ROADMAP.md) &nbsp;·&nbsp; [CHANGELOG.md](CHANGELOG.md) &nbsp;·&nbsp; [Vote on open issues →](https://github.com/selcamx/enzo/issues)
 
 <br>
 
@@ -211,26 +182,15 @@ Audio, transcripts, voiceprints, chats, and Memory stay encrypted in `~/Library/
 
 ## Install & Requirements
 
-**Homebrew:**
-
 ```bash
 brew install --cask selcamx/tap/enzo
 ```
 
-**Or direct DMG:**
+Or **[download the signed DMG](https://tryenzo.ai/download?from=github_readme)** ([all releases](https://github.com/selcamx/enzo/releases)), drag **Enzo.app** to `/Applications`, and sign in — no credit card needed.
 
-1. **[Download the latest signed DMG](https://tryenzo.ai/download?from=github_readme)** (or grab any release from [GitHub Releases](https://github.com/selcamx/enzo/releases)).
-2. Drag **Enzo.app** into `/Applications` and sign in with Apple, Google, or an email code (no credit card needed). Local models download automatically in the background and updates install via Sparkle.
-
-Verify the Apple Developer ID signature and notarization at any time:
-
-```bash
-spctl --assess --type execute -vv /Applications/Enzo.app
-```
-
-- **Requirements:** Apple Silicon Mac (M1 or newer) · macOS 15 Sequoia or later · `64 MB` native Swift app + `~1.1 GB` local models *(dictation ready after first `518 MB`)*
-- **Languages:** 25 European languages auto-detected offline; post-meeting notes match the meeting’s language; app UI in English
-- **Key shortcuts:** `Right ⌥` record · `Right ⌘` Chat · `⌘K` offline search · `⌘1`–`⌘4` Speak, Memory, Loops, Apps ([full reference →](https://tryenzo.ai/docs/shortcuts))
+- **System:** Apple Silicon Mac (M1+) · macOS 15+ · `64 MB` native Swift app + `~1.1 GB` local models
+- **Languages:** 25 European languages offline; meeting notes match the call’s language
+- **Shortcuts:** `Right ⌥` dictate · `Right ⌘` Chat · `⌘K` search · `⌘1`–`⌘4` Speak, Memory, Loops, Apps ([reference →](https://tryenzo.ai/docs/shortcuts))
 
 <br>
 
@@ -238,18 +198,20 @@ spctl --assess --type execute -vv /Applications/Enzo.app
 
 ## Pricing
 
-**Free to start, no credit card required.** Free includes **unlimited local dictation**, **30 meeting minutes every week**, **7-day Memory & Chat history** *(older days stay saved encrypted on your Mac)*, local speaker recognition, weekly AI, and all 11 connected apps. Upgrade in-app to **Plus** ($10/mo or $100/yr) for 240 meeting minutes/week, full Memory & Chat history, 5× Free’s AI, Low/Medium/High effort, and scheduled Loops — or **Pro** ($20/mo or $200/yr) for unlimited meetings, 20× Free’s AI, and High-effort Loops. Backed by a **14-day one-click refund** in the app, and you can share an invite link from **Help** to give a friend a month of Plus and earn a month free. [Compare plans on tryenzo.ai/pricing →](https://tryenzo.ai/pricing)
+- **Free** — Unlimited offline dictation, 30 meeting min/wk, 7-day Memory & Chat *(older days stay encrypted on your Mac)*, speaker ID, weekly AI, and all 11 connected apps.
+- **Plus · $10/mo** *($100/yr)* — 240 meeting min/wk, full Memory & Chat history, 5× Free’s AI, Low/Medium/High effort, and Loops.
+- **Pro · $20/mo** *($200/yr)* — Unlimited meetings, 20× Free’s AI, and High-effort Loops.
+
+No credit card to start, **14-day one-click refund** in-app. [Compare plans →](https://tryenzo.ai/pricing)
 
 <br>
 
 ---
 
-## Support & Community
+## Support
 
-The fastest way to report a bug, request a feature, or message support privately is right inside Enzo: choose **Help › Contact…** in the menu bar. You can paste screenshots, attach sanitized diagnostics privately, and optionally get credited by first name on public issues.
+Report bugs or message us directly in-app via **Help › Contact…**, or reach out below:
 
-- **Questions & feature ideas:** [GitHub Discussions](https://github.com/selcamx/enzo/discussions) · [Open an issue](https://github.com/selcamx/enzo/issues/new/choose)
-- **Docs & release history:** [tryenzo.ai/docs](https://tryenzo.ai/docs) · [CHANGELOG.md](CHANGELOG.md) · [All releases](https://github.com/selcamx/enzo/releases)
-- **Account, billing & security:** [hello@tryenzo.ai](mailto:hello@tryenzo.ai) · [SECURITY.md](SECURITY.md)
+[GitHub Discussions](https://github.com/selcamx/enzo/discussions) &nbsp;·&nbsp; [Open an issue](https://github.com/selcamx/enzo/issues/new/choose) &nbsp;·&nbsp; [Documentation](https://tryenzo.ai/docs) &nbsp;·&nbsp; [CHANGELOG.md](CHANGELOG.md) &nbsp;·&nbsp; [SECURITY.md](SECURITY.md) &nbsp;·&nbsp; [hello@tryenzo.ai](mailto:hello@tryenzo.ai)
 
-<sub>This public repository hosts Enzo’s signed macOS releases, changelog, issue tracker, and discussions. Enzo is proprietary software governed by the <a href="https://tryenzo.ai/terms">Terms of Service</a> (releases prior to 2.0 are legacy Chirp builds). Built for macOS by <a href="https://github.com/selcamx">Selim Cam</a> · <a href="https://x.com/selcamx">X</a>.</sub>
+<sub>Proprietary software governed by the <a href="https://tryenzo.ai/terms">Terms of Service</a>. Built for macOS by <a href="https://github.com/selcamx">Selim Cam</a> · <a href="https://x.com/selcamx">X</a>.</sub>
