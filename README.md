@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/selcamx/enzo/releases/latest"><img src="https://img.shields.io/github/v/release/selcamx/enzo?label=release&style=flat-square&color=18181b" alt="Latest release"></a>&nbsp;<img src="https://img.shields.io/badge/macOS-15%2B%20Apple%20Silicon-18181b?style=flat-square&logo=apple&logoColor=white" alt="macOS 15+ Apple Silicon">&nbsp;<a href="https://tryenzo.ai/benchmark"><img src="https://img.shields.io/badge/benchmark-50--100%20ms%20%C2%B7%201.13%25%20WER-0d6a73?style=flat-square" alt="50-100 ms · 1.13% WER"></a>&nbsp;<img src="https://img.shields.io/badge/dictation-unlimited%20%26%20offline-166534?style=flat-square" alt="Unlimited Offline Dictation">
+  <a href="https://github.com/selcamx/enzo/releases/latest"><img src="https://img.shields.io/github/v/release/selcamx/enzo?label=release&style=flat-square&color=18181b" alt="Latest release"></a>&nbsp;<img src="https://img.shields.io/badge/macOS-15%2B%20Universal-18181b?style=flat-square&logo=apple&logoColor=white" alt="macOS 15+ Apple Silicon & Intel">&nbsp;<a href="https://tryenzo.ai/benchmark"><img src="https://img.shields.io/badge/benchmark-50--100%20ms%20%C2%B7%201.13%25%20WER-0d6a73?style=flat-square" alt="50-100 ms · 1.13% WER"></a>&nbsp;<img src="https://img.shields.io/badge/dictation-unlimited%20%26%20offline-166534?style=flat-square" alt="Unlimited Offline Dictation">
 </p>
 
 <p align="center">
@@ -75,7 +75,7 @@
 Press **Right `⌥`** to speak into any Mac app — clean, punctuated text lands at your cursor in **50–100 ms**. Runs 100% on-device across 25 languages with custom vocabulary, unlimited on every plan including Free.
 
 <p align="center">
-  <img src=".github/readme/dictation.webp" width="640" alt="A dictated reply in Mail, landed at the cursor in 84 ms with Enzo in the notch and menu bar">
+  <img src=".github/readme/dictation.webp" width="680" alt="Dictating a reply in Apple Mail in 78 ms with Enzo’s concave-winglet Solo notch strip active">
 </p>
 
 <br>
@@ -85,7 +85,7 @@ Press **Right `⌥`** to speak into any Mac app — clean, punctuated text lands
 Captures mic and system audio locally for Zoom, Meet, Teams, FaceTime, Slack, and in-person rooms — no bot joins your call. Names speakers on-device, hides automatically during screen shares with **Ghost mode**, and writes notes in the meeting’s language.
 
 <p align="center">
-  <img src=".github/readme/meetings.webp" width="640" alt="Enzo’s notch open on a live call transcript with Juno, Maya, You, and Kai named, Ghost mode active, and Live, Notes, and Chat tabs">
+  <img src=".github/readme/meetings.webp" width="680" alt="Enzo’s concave-winglet Meeting notch open on a live call transcript with Juno, Maya, and You named, quick-action chips, and Ghost mode active">
 </p>
 
 <br>
@@ -95,7 +95,7 @@ Captures mic and system audio locally for Zoom, Meet, Teams, FaceTime, Slack, an
 An opt-in encrypted timeline of active window text on your Mac — never screenshots or video. Browse your day in **Story** and **Log** views or search offline with `⌘K`, with secrets and private windows skipped automatically.
 
 <p align="center">
-  <img src=".github/readme/memory.webp" width="640" alt="Memory Story and Log view for a day with interactive timeline bar, chronological stretches, and offline search">
+  <img src=".github/readme/memory.webp" width="680" alt="Enzo Memory Story and Log window showing chronological day stretches, app icons, timeline strip, and offline ⌘K search">
 </p>
 
 <br>
@@ -105,7 +105,7 @@ An opt-in encrypted timeline of active window text on your Mac — never screens
 Press **Right `⌘`** to ask across meetings, Memory, files, **Apple Mail, Calendar, Messages, Notes, Reminders, Contacts, Folders, Notion, and Claude Code / Codex / Gemini CLI**. Every answer cites its sources, and nothing is sent or changed without your click.
 
 <p align="center">
-  <img src=".github/readme/chat.webp" width="640" alt="Chat answering “When does Juno need the quote?” from Apple Mail and a meeting transcript across connected Mac apps">
+  <img src=".github/readme/chat.webp" width="680" alt="Enzo Chat window answering a question across Apple Mail, a meeting transcript, and Apple Notes with cited source pills and Mail draft action">
 </p>
 
 <br>
@@ -117,7 +117,7 @@ Schedule recurring briefs in plain English (*Every weekday*, *Through the day*, 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/readme/loops-dark.webp">
-    <img src=".github/readme/loops-light.webp" width="640" alt="Enzo Loops page showing scheduled recurring briefs and answers">
+    <img src=".github/readme/loops-light.webp" width="680" alt="Enzo Loops page showing scheduled recurring briefs and answers">
   </picture>
 </p>
 
@@ -169,7 +169,7 @@ Recordings, transcripts, voiceprints, chats, and Memory stay encrypted locally i
   <a href="ROADMAP.md">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/readme/roadmap-dark.svg">
-      <img src=".github/readme/roadmap-light.svg" width="100%" alt="Enzo shipping timeline and roadmap showing 37 signed Mac releases since March 2026, v2.0.14 current, and upcoming sharing, connectors, and platforms">
+      <img src=".github/readme/roadmap-light.svg" width="100%" alt="Enzo shipping timeline and roadmap showing 38 signed Mac releases since March 2026, v2.0.15 current, and upcoming sharing, connectors, and platforms">
     </picture>
   </a>
 </p>
@@ -188,7 +188,7 @@ brew install --cask selcamx/tap/enzo
 
 Or **[download the signed DMG](https://tryenzo.ai/download?from=github_readme)** ([all releases](https://github.com/selcamx/enzo/releases)), drag **Enzo.app** to `/Applications`, and sign in — no credit card needed.
 
-- **System:** Apple Silicon Mac (M1+) · macOS 15+ · `64 MB` native Swift app + `~1.1 GB` local models
+- **System:** Apple Silicon or Intel Mac · macOS 15+ · Universal Swift app + `~1.1 GB` local models
 - **Languages:** 25 European languages offline; meeting notes match the call’s language
 - **Shortcuts:** `Right ⌥` dictate · `Right ⌘` Chat · `⌘K` search · `⌘1`–`⌘4` Speak, Memory, Loops, Apps ([reference →](https://tryenzo.ai/docs/shortcuts))
 

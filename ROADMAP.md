@@ -1,6 +1,6 @@
 # Enzo Roadmap & Shipping Timeline
 
-**3,060 commits · 37 signed Mac releases · ~350,000 lines of native Swift** since the first commit on **October 25, 2025**. Every release is signed, Apple-notarized, and delivered automatically via Sparkle (and via `brew install --cask selcamx/tap/enzo`).
+**3,060+ commits · 38 signed Mac releases · ~350,000 lines of native Swift** since the first commit on **October 25, 2025**. Every release is signed, Apple-notarized, and delivered automatically via Sparkle (and via `brew install --cask selcamx/tap/enzo`).
 
 - **Interactive web timeline:** [tryenzo.ai/roadmap](https://tryenzo.ai/roadmap)
 - **Vote on upcoming features:** React with 👍 on any open [feature request](https://github.com/selcamx/enzo/issues?q=is%3Aopen+label%3Aenhancement+sort%3Areactions-%2B1-desc) or share workflows in [Discussions](https://github.com/selcamx/enzo/discussions).
@@ -24,9 +24,14 @@
 
 ---
 
-## Enzo 2.0 Timeline (Nov – Dec 2026 — 15 Releases · 733 Commits)
+## Enzo 2.0 Timeline (Nov – Dec 2026 — 16 Releases)
 
-### Dec 8, 2026 — [`v2.0.14`](https://github.com/selcamx/enzo/releases/tag/v2.0.14) *(Current)*
+### Dec 10, 2026 — [`v2.0.15`](https://github.com/selcamx/enzo/releases/tag/v2.0.15) *(Current)*
+- **Intel Mac support** — Runs natively on both Apple Silicon and Intel Macs on macOS 15 or later.
+- **Unlimited solo dictation on every plan** — Free includes unlimited local dictation, 30 weekly meeting minutes, and 7-day Memory & Chat history.
+- **Memory & painted companion scenes** — Recall is now **Memory** across the app, paired with a new companion app icon, painted scenes, and refreshed Loops, Memory Story, and sidebar Usage cards.
+
+### Dec 8, 2026 — [`v2.0.14`](https://github.com/selcamx/enzo/releases/tag/v2.0.14)
 - **Invite friends for a free month** — Share your personal invite link or email from the Help menu to give a month of Plus and earn a month free.
 - **Unified Contact sheet with screenshots** — Report a bug, suggest a feature, or message support privately from one sheet, with screenshot pasting and file attachments.
 - **Refined themes, flush title bar & speed pass** — Deeper contrast across all six themes, anchored toolbar controls, crisp Speak cards, unified notification cards, and instant tab switching and scrolling.
