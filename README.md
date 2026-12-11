@@ -82,7 +82,7 @@ Press **Right `⌥`** to speak into any Mac app — clean, punctuated text lands
 
 ### 2. Bot-free meeting notes
 
-Captures mic and system audio locally for Zoom, Meet, Teams, FaceTime, Slack, and in-person rooms — no bot joins your call. Names speakers on-device, hides automatically during screen shares with **Ghost mode**, and writes notes in the meeting’s language.
+Captures mic and system audio locally for Zoom, Meet, Teams, FaceTime, Slack, and in-person rooms — no bot joins your call. Names speakers on-device, lets you toggle **Ghost mode** on or off to hide Enzo during screen shares, and writes notes in the meeting’s language.
 
 <p align="center">
   <img src=".github/readme/meetings.webp" width="680" alt="Enzo’s concave-winglet Meeting notch open on a live call transcript with Juno, Maya, and You named, quick-action chips, and Ghost mode active">
@@ -203,11 +203,12 @@ Or **[download the signed DMG](https://tryenzo.ai/download?from=github_readme)**
 | **Price** | **$0** | **$10/mo** *($100/yr)* | **$20/mo** *($200/yr)* |
 | **Offline dictation** | Unlimited | Unlimited | Unlimited |
 | **Bot-free meetings** | 30 min / week | 240 min / week | Unlimited |
+| **Ghost mode (screen shares)** | — | ✓ | ✓ |
 | **Memory & Chat history** | 7 days *(older saved locally)* | Full history | Full history |
 | **Weekly AI** | Included | 5× Free’s AI | 20× Free’s AI |
 | **Chat effort** | Low | Low · Med · High | Low · Med · High |
 | **Scheduled Loops** | — | ✓ | ✓ *(+ High-effort)* |
-| **11 apps & Ghost mode** | ✓ | ✓ | ✓ |
+| **11 connected Mac apps** | ✓ | ✓ | ✓ |
 
 No credit card to start · **14-day one-click refund** in the app · Cancel anytime · [Compare plans →](https://tryenzo.ai/pricing)
 
